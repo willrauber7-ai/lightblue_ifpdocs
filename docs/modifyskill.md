@@ -1,44 +1,49 @@
-> [!NOTE|style:flat|label:Note]
-> 除烟雾陷阱外，其余技能均来自[VoyageDB](https://github.com/DBmaoha)的[Super.Mixed.Game](https://github.com/DBmaoha/Super.Mixed.Game)，在此由衷感谢！
+> [!NOTE|style:flat|label:Note / Nota]
+> Apart from Smoke Trap, all abilities come from [VoyageDB](https://github.com/DBmaoha)'s [Super.Mixed.Game](https://github.com/DBmaoha/Super.Mixed.Game). Sincere thanks!
+>
+> Exceto a Armadilha de fumaça, todas as habilidades vêm do [Super.Mixed.Game](https://github.com/DBmaoha/Super.Mixed.Game) de [VoyageDB](https://github.com/DBmaoha). Muito obrigado!
 
-### 隐身力场
+### Cloaking field / Campo de camuflagem
 
-启用：女隐身铁驭
+Enabled: female Cloak Pilot. / Ativação: Piloto feminina de Camuflagem.
 
-效果：扔出一个隐身力场，力场会持续让范围内友军隐身
+Effect: throw a cloaking field that continually cloaks allies in range.
+<br/>Efeito: lança um campo de camuflagem que mantém os aliados na área invisíveis.
 
-### 重力电梯
+### Gravity lift / Elevador gravitacional
 
-启用：女脉冲刀铁驭
+Enabled: female Pulse Blade Pilot. / Ativação: Piloto feminina de Lâmina de Pulso.
 
-效果：详见Apex英雄"地平线"战术技能
+Effect: see Horizon's tactical ability in Apex Legends. / Efeito: consulte a habilidade tática da Horizon em Apex Legends.
 
-### 滑索枪
+### Zipline gun / Arma de tirolesa
 
-启用：女钩爪铁驭
+Enabled: female Grapple Pilot. / Ativação: Piloto feminina de Arpéu.
 
-效果：详见Apex英雄"探路者"终极技能
+Effect: see Pathfinder's ultimate in Apex Legends. / Efeito: consulte a habilidade suprema do Pathfinder em Apex Legends.
 
-### 破坏球
+### Wrecking ball / Bola de demolição
 
-启用：女激素铁驭
+Enabled: female Stim Pilot. / Ativação: Piloto feminina de Estimulante.
 
-效果：详见Apex英雄"疯玛吉"终极技能
+Effect: see Mad Maggie's ultimate in Apex Legends. / Efeito: consulte a habilidade suprema da Mad Maggie em Apex Legends.
 
-### 烟雾陷阱
+### Smoke trap / Armadilha de fumaça
 
-启用：女A盾铁驭
+Enabled: female A-Wall Pilot. / Ativação: Piloto feminina de Muralha A.
 
-效果：扔出一个烟饼，落地后快速释放一团巨大的烟雾，在烟雾内的敌人会被高亮
+Effect: throw a smoke canister that rapidly creates a large cloud on landing. Enemies inside the smoke are highlighted.
+<br/>Efeito: lança um dispositivo que cria rapidamente uma grande nuvem de fumaça ao aterrissar. Inimigos dentro dela são destacados.
 
-### 传送门
+### Portal / Portal
 
-启用：女相位铁驭
+Enabled: female Phase Shift Pilot. / Ativação: Piloto feminina de Deslocamento de Fase.
 
-效果：详见Apex英雄"恶灵"终极技能
+Effect: see Wraith's ultimate in Apex Legends. / Efeito: consulte a habilidade suprema da Wraith em Apex Legends.
 
-### 幻影转移
+### Holo transfer / Transferência holográfica
 
-启用：女幻影铁驭
+Enabled: female Holo Pilot. / Ativação: Piloto feminina Holográfica.
 
-效果：在放出一个幻影后，你可以在此幻影消失或被摧毁之前转移到此幻影的位置
+Effect: after deploying a holographic decoy, you can move to its position before it disappears or is destroyed.
+<br/>Efeito: depois de lançar uma isca holográfica, pode-se transferir para sua posição antes que ela desapareça ou seja destruída.

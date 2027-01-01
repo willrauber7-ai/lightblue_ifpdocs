@@ -1,216 +1,220 @@
-> [!NOTE|style:flat|label:Note]
-> 一般来讲我不会把代码上的变动写在changelog里，这边只会放你能玩的出来的改动，如果你见到某个版本改动很少，那肯定背后有大量的代码重构或者屎山修复
+> [!NOTE|style:flat|label:Note / Nota]
+> Generally, I do not put code changes in the changelog, only changes you can experience while playing. If a version has few changes, it likely involved extensive refactoring or spaghetti-code fixes.
+>
+> Geralmente não incluo mudanças no código neste registro; apenas aquelas perceptíveis ao jogar. Se uma versão tiver poucas mudanças, provavelmente houve muita refatoração ou correção de código espaguete.
 
 ## 12.9 LTS
 
-  - SCP-018现在自带自瞄，不然没啥用
+- SCP-018 now aims automatically; otherwise it was not very useful.<br/>O SCP-018 agora mira automaticamente; antes não era muito útil.
 
-  - 修复原版bug：离子在未手持主武器的情况下瞄准/取消瞄准时再换回主武器会导致主武器的瞄准/取消瞄准函数没有被跑到并导致伤害，特效异常的问题
+- Fixed a vanilla bug where Ion aiming/unaiming without the primary weapon equipped and then switching back did not run its aim/unaim callbacks, causing abnormal damage and effects.<br/>Corrigido um bug original em que mirar/desmirar com Íon sem empunhar a arma principal e depois voltar a ela não executava as funções de mira/desmira, causando dano e efeitos anormais.
 
-  - 增大训牛有效范围，训牛离开不再继承训牛泰坦的速度
+- Increased effective rodeo range; leaving a rodeo no longer inherits the rodeoed Titan's velocity.<br/>Aumentado o alcance efetivo do rodeio; sair do rodeio não herda mais a velocidade do Titã montado.
 
-  - 提高离机速度，不按方向键离机时无xy轴速度改为当没按下方向键时离机默认认为按下了-y方向（即为：朝后）
+- Increased disembark speed: without directional input, disembark no longer has zero XY speed but assumes the negative Y direction (backward).<br/>Aumentada a velocidade de desembarque: sem pressionar teclas direcionais, o desembarque não tem mais velocidade XY zero, mas assume a direção Y negativa (para trás).
 
-  - 隆重悼念Stable服务器，享年几个小时就觉得还不如开个纯ttdm就关了一点也不好玩
+- In solemn memory of Stable: it lasted a few hours before I felt pure TTDM would be better and shut it down. Not fun at all.<br/>Em memória solene de Stable: durou algumas horas até eu sentir que TTDM puro seria melhor e desligá-lo. Nada divertido.
 
 ## 12.8
 
-  - Stable服务器回归，为其选了个清晰的爽服定位
+- Stable server returned with a clear high-action focus.<br/>Servidor Stable retornou com foco claro em ação intensa.
 
-  - 小削弱帝王
+- Slightly nerfed Monarch.<br/>Monarca recebeu pequena redução de poder.
 
-  - 新增TTDM电池空投
+- Added TTDM battery airdrops.<br/>Adicionadas entregas aéreas de baterias no TTDM.
 
-  - 新增连杀奖励空投
+- Added killstreak reward airdrops.<br/>Adicionadas entregas aéreas de recompensas de sequência.
 
-  - 修复执政官主武器蓄能时莫名有0.6秒硬直的问题（不是谁给执政官主武器写的0.6秒换弹时间什么玩意）
+- Fixed an inexplicable 0.6-second recovery delay on Archon's main weapon charging (why did somebody give it a 0.6-second reload time?).<br/>Corrigida uma demora inexplicável de 0,6 s ao carregar a arma principal do Arconte (por que alguém colocou 0,6 s de tempo de recarga nela?).
 
-  - 修复执政官在NPC泰坦情况下可以无视充能时间想射就射
+- Fixed Archon NPC Titans ignoring charge time and firing at will.<br/>Corrigidos Titãs NPC Arconte ignorando o tempo de carga e disparando à vontade.
 
-  - gui交付失败时关闭前不会更改选择的元素
+- GUI delivery failures no longer change the selected element before closing.<br/>Falhas na entrega da GUI não alteram mais o elemento selecionado antes de fechar.
 
-  - 野兽四号技能组大调整，降低能造成的伤害提升恢复速度
+- Reworked Brute 4's abilities substantially: reduced damage and increased recharge speed.<br/>Reformulado significativamente o conjunto de habilidades do Brute 4: dano reduzido e velocidade de recarga aumentada.
 
-  - 现在可以在无法切换队伍的模式里强制切换队伍
+- Team switching can now be forced in modes that disallow it.<br/>Agora é possível forçar a troca de equipe em modos que não a permitem.
 
-  - 从上游更新rodeo，略微调低训牛击杀所需时间
+- Updated rodeo from upstream, slightly reducing rodeo kill time.<br/>Rodeio atualizado a partir do upstream, reduzindo ligeiramente o tempo de eliminação por rodeio.
 
-  - 从上游拉取更新ctf模式
+- Pulled upstream CTF mode updates.<br/>Importadas atualizações upstream do modo CTF.
 
-  - 现在受击时不会掐掉gui，会将gui变色并显示信息
+- Taking damage no longer closes the GUI; it changes color and displays information.<br/>Receber dano não fecha mais a GUI; ela muda de cor e exibe informações.
 
-  - 新增炫彩聊天文字，玩家可以用指令改变颜色
+- Added colorful chat text; players can use commands to change colors.<br/>Adicionado texto colorido ao chat; jogadores podem alterar cores por comandos.
 
-  - 修复一个gui导致的死锁崩溃问题
+- Fixed a GUI-related deadlock crash.<br/>Corrigida uma falha de deadlock relacionada à GUI.
 
-  - 训牛按F不再可以丢手榴弹（半年多了怎么没人给我反馈啊）
+- Pressing F during a rodeo no longer throws grenades (why did no one report this after half a year?).<br/>Pressionar F durante o rodeio não arremessa mais granadas (por que ninguém me relatou isto após mais de meio ano?).
 
-  - 巨妖盾改了个颜色和血量
+- Changed Kraken shield color and health.<br/>Alteradas a cor e a vida do escudo do Kraken.
 
-  - 修GUI中SCP018获取进度使用的是轨道打击的计数的问题
+- Fixed SCP018 progress in the GUI using the orbital strike counter.<br/>Corrigido o progresso do SCP018 na GUI que usava o contador de ataque orbital.
 
-  - 修会在战争游戏地图发生的极罕见崩溃bug
+- Fixed a very rare crash bug on War Games.<br/>Corrigida uma falha raríssima no mapa War Games.
 
-  - 巡弋飞弹模型碰撞调整
+- Adjusted cruise missile model collision.<br/>Ajustada a colisão do modelo do míssil de cruzeiro.
 
-  - 现在玩家掉线重连会尝试恢复连杀数据
+- Reconnecting disconnected players now attempts to restore killstreak data.<br/>A reconexão de jogadores desconectados agora tenta restaurar os dados de sequência.
 
-  - 修复巡飞弹会被范围攻击武器攻击会导致提前爆的bug
+- Fixed area attacks causing cruise missiles to explode early.<br/>Corrigido bug que fazia ataques em área explodirem mísseis de cruzeiro prematuramente.
 
-  - votecommand重写
+- Rewrote votecommand.<br/>Reescrito votecommand.
 
-  - 现在使用了独立的damagesourceid追踪核武泰坦和轨道轰炸，方便平衡
+- Separate damagesourceid values now track Nuclear Titans and orbital bombardments for easier balancing.<br/>Valores distintos de damagesourceid agora rastreiam Titãs Nucleares e bombardeios orbitais para facilitar o equilíbrio.
 
-  - 训牛黄血不再减半伤害
+- Rodeo damage on doomed Titans is no longer halved.<br/>O dano de rodeio contra Titãs condenados não é mais reduzido pela metade.
 
-  - 修复一些客制化武器击中vortexSphere会导致变成原版武器效果的问题
+- Fixed some custom weapons turning into vanilla weapon effects after hitting vortexSphere.<br/>Corrigidas certas armas personalizadas que passavam a produzir efeitos da arma original ao atingir vortexSphere.
 
-  - 修复镭射炮打不死人的问题
+- Fixed Laser Shot not being able to kill players.<br/>Corrigido o Tiro Laser que não conseguia eliminar jogadores.
 
-  - 修复被天图标记光束标记时下机会继承到铁驭上的问题
+- Fixed Atlas marking beam effects transferring to the Pilot upon disembarking.<br/>Corrigido o efeito do feixe de marcação de Atlas que era transferido ao Piloto ao desembarcar.
 
-  - 连杀奖励获得要求调低
+- Reduced killstreak reward requirements.<br/>Reduzidos os requisitos das recompensas de sequência.
 
 ## 12.7
 
-- 进一步优化GUI菜单
+- Further optimized the GUI menu.<br/>Menu GUI otimizado ainda mais.
 
-- 修复Broadcast不显示的问题
+- Fixed Broadcast not displaying.<br/>Corrigido Broadcast que não aparecia.
 
-- 重写hud消息优先级
+- Rewrote HUD message priority.<br/>Reescrita a prioridade das mensagens do HUD.
 
-- 新增连杀奖励SCP-018
+- Added SCP-018 killstreak reward.<br/>Adicionada a recompensa de sequência SCP-018.
 
-- 修复GUI菜单的一些bug
+- Fixed some GUI menu bugs.<br/>Corrigidos alguns bugs do menu GUI.
 
 ## 12.6
 
-- rotation模式新增铁对铁
+- Added Titan Brawl to Rotation.<br/>Adicionado Briga de Titãs ao Rotation.
 
-- 重力电梯空中手感优化，大幅度增加速度
+- Improved Gravity Lift aerial handling; greatly increased speed.<br/>Melhoradas as sensações aéreas do Elevador Gravitacional; velocidade bastante aumentada.
 
-- stable泰坦获取速度改为2倍
+- Stable Titan acquisition speed changed to 2×.<br/>Velocidade de obtenção de Titãs em Stable alterada para 2×.
 
-- stable现在开局时会随机刷新电池，第一次复活时会给予一颗电池，解决开局没电池冲护盾的问题
+- Stable now randomly spawns batteries at match start and grants a battery on first respawn, preventing shield charging problems at the start.<br/>Stable agora gera baterias aleatoriamente no início da partida e concede uma no primeiro renascimento, evitando a falta de baterias para carregar escudos no início.
 
-- 轨道打击释放的核武数量提升一倍
+- Doubled the number of nuclear blasts released by Orbital Strike.<br/>Dobrada a quantidade de explosões nucleares liberadas por Ataque Orbital.
 
-- 重新平衡执政官，护盾削弱
+- Rebalanced Archon; weakened its shield.<br/>Arconte reequilibrado; escudo enfraquecido.
 
-- 重新平衡野兽，略微增强
+- Rebalanced Brute; slightly buffed.<br/>Brute reequilibrado; levemente fortalecido.
 
-- rotation现在支持投票选择模式
+- Rotation now supports voting for the mode.<br/>Rotation agora admite votação para selecionar o modo.
 
-- 重新平衡客制化技能，缩短大部分技能的冷却，烟饼改为可以扔两个
+- Rebalanced custom abilities, shortening most cooldowns; Smoke Trap can now throw two charges.<br/>Habilidades personalizadas reequilibradas, com maioria das recargas reduzidas; a Armadilha de Fumaça agora pode lançar duas cargas.
 
-- 新增轨道打击连杀奖励
+- Added Orbital Strike killstreak reward.<br/>Adicionada a recompensa de sequência Ataque Orbital.
 
 ## 12.5
 
-- 修复野牛在未按下任何移动键时启动野牛突刺会导致技能无作用的问题
+- Fixed Bison Charge having no effect when used without any movement key pressed.<br/>Corrigida a Investida do Bisão que não surtia efeito se nenhuma tecla de movimento estivesse pressionada.
 
 ## 12.4
 
-- 增加巨妖球状闪电的一条闪电链特效，从光球连接到巨妖本身
+- Added a chain lightning effect from Kraken's Ball Lightning sphere to Kraken itself.<br/>Adicionado efeito de corrente elétrica da esfera de Relâmpago Globular do Kraken até o próprio Kraken.
 
-- 被天图标记的泰坦现在有对应的hud提示
+- Titans marked by Atlas now get a corresponding HUD notification.<br/>Titãs marcados por Atlas agora recebem aviso correspondente no HUD.
 
-- 优化重生点
+- Optimized respawn points.<br/>Pontos de renascimento otimizados.
 
-- 修复了电弧机炮无法攻击采集机的问题
+- Fixed Arc Cannon being unable to attack the Harvester.<br/>Corrigido o Canhão de Arco incapaz de atacar a Colheitadeira.
 
-- 修复了巡弋飞弹可能会导致意外的出图死亡的问题
+- Fixed cruise missiles sometimes causing accidental out-of-bounds deaths.<br/>Corrigidos mísseis de cruzeiro que às vezes causavam mortes acidentais fora do mapa.
 
-- 从DB的仓库更新了训牛相关的文件
+- Updated rodeo-related files from DB's repository.<br/>Arquivos relacionados ao rodeio atualizados a partir do repositório de DB.
 
-- 修复rotation中某些模式的某些bug
+- Fixed certain bugs in some Rotation modes.<br/>Corrigidos determinados bugs em alguns modos do Rotation.
 
-- 现在被训牛时下机你的泰坦会配合低头，这会让你更容易打到正在训牛的铁驭
+- When you disembark while being rodeoed, your Titan now lowers its head to make it easier to shoot the Pilot rodeoing it.<br/>Ao desembarcar durante um rodeio, seu Titã agora abaixa a cabeça para facilitar acertar o Piloto montado.
 
 ## 12.3
 
-- 基于VoyageDB大佬的_vortex文件进行更改
+- Changes based on VoyageDB's _vortex file.<br/>Mudanças baseadas no arquivo _vortex de VoyageDB.
 
-- 现在涡旋盾会正常反弹所有客制化武器
+- Vortex Shield now correctly reflects all custom weapons.<br/>Escudo de Vórtice agora reflete corretamente todas as armas personalizadas.
 
-- 执政官涡旋盾吞子弹问题修复
+- Fixed Archon's Vortex Shield swallowing bullets.<br/>Corrigido o Escudo de Vórtice do Arconte que engolia projéteis.
 
 ## 12.0
 
-- 哦是的这次更新真的很多，兼容和优化那些铁驭技能真的要让我去世
+- Oh yes, this update really is huge; making those Pilot abilities compatible and optimized was killing me.<br/>Ah, sim, esta atualização é realmente enorme; compatibilizar e otimizar as habilidades dos Pilotos quase me matou.
 
-- 更新了七个客制化铁驭技能
+- Updated seven custom Pilot abilities.<br/>Atualizadas sete habilidades personalizadas dos Pilotos.
 
-- 后面忘了
+- Forgot what else.<br/>Esqueci o resto.
 
 ## 11.4
 
-- 修复巡弋飞弹可能导致noclip的问题
+- Fixed cruise missiles potentially causing noclip.<br/>Corrigidos mísseis de cruzeiro que potencialmente causavam noclip.
 
-- 修复重生点选点问题
+- Fixed spawn-point selection.<br/>Corrigida a seleção de pontos de renascimento.
 
 ## 11.3
 
-- 新增投票插件
+- Added voting plugin.<br/>Adicionado plugin de votação.
 
-- chatcommand全面覆盖
+- Full chatcommand coverage.<br/>Cobertura completa do chatcommand.
 
-- 重生点新增libsvm支持
+- Added libsvm support for spawn points.<br/>Adicionado suporte a libsvm aos pontos de renascimento.
 
 ## 11.2
 
-- 修复浪人快速剑封的问题
+- Fixed Ronin's rapid Sword Block.<br/>Corrigido o Bloqueio de Espada rápido do Ronin.
 
-- 新增反蹲起系统
+- Added anti-teabagging system.<br/>Adicionado sistema antiteabagging.
 
-- 在rotation中ai现在可以使用步枪消耗泰坦的护盾
+- In Rotation, AI can now use rifles to deplete Titan shields.<br/>Em Rotation, a IA agora pode usar rifles para consumir os escudos de Titãs.
 
-- 修复重生点的问题
+- Fixed spawn-point issues.<br/>Corrigidos problemas nos pontos de renascimento.
 
-- 修复铁驭护盾会吃到友军伤害的问题
+- Fixed Pilot shields receiving friendly fire.<br/>Corrigidos escudos de Pilotos recebendo fogo amigo.
 
-- 优化若干垃圾
+- Optimized assorted junk.<br/>Otimizadas várias porcarias.
 
 ## 11.1
 
-- 其实没更新什么，更多的是底层代码优化和体验上的优化以及修一大堆bug
+- Not much was updated; mainly low-level code and experience optimizations, and a large number of bug fixes.<br/>Não foram feitas muitas atualizações; principalmente otimizações de código de baixo nível, experiência e muitas correções de bugs.
 
-- 野牛Q重做，巨妖盾现在吃到近战会立刻摧毁
+- Reworked Bison Q; Kraken's shield now breaks immediately when hit by melee.<br/>Reformulada a habilidade Q do Bisão; o escudo do Kraken agora se rompe imediatamente ao receber ataque corpo a corpo.
 
-- 部分游戏模式最后一分钟和被动平衡优化
+- Optimized final-minute and passive balancing in some game modes.<br/>Otimizados o último minuto e o equilíbrio passivo em alguns modos de jogo.
 
-- 修了烈焰罐子特定情况点燃多倍伤害的bug（存疑，但是我加了个检查让他不会发生这种事）
+- Fixed Scorch canisters dealing multiplied damage under specific ignition conditions (uncertain, but added a check to prevent this).<br/>Corrigido um bug de dano multiplicado dos recipientes de gás do Chamusco em condições específicas de ignição (incerto, mas adicionei uma verificação para evitá-lo).
 
-- GUI菜单优化，现在电池相关元素会在第二行，并在开启时总是重定向至第一行的首个元素
+- Optimized GUI menu: battery-related elements are now on the second row and opening always redirects to the first element of the first row.<br/>Menu GUI otimizado: elementos relativos a baterias ficam na segunda linha e a abertura sempre redireciona ao primeiro elemento da primeira linha.
 
 ## 11.0
 
-- 重新平衡巨妖
+- Rebalanced Kraken.<br/>Kraken reequilibrado.
 
-- 修复一堆bug
+- Fixed many bugs.<br/>Corrigidos muitos bugs.
 
-- 更好的铁驭护盾受击效果
+- Improved Pilot shield hit effects.<br/>Melhorados os efeitos de impacto do escudo do Piloto.
 
-- ai使用武器的伤害复原
+- Restored damage for weapons used by AI.<br/>Restaurado o dano das armas usadas pela IA.
 
-- 巨妖重做
+- Reworked Kraken.<br/>Kraken reformulado.
 
 ## 10.0
 
-- 新增铁御护盾
+- Added Pilot shields.<br/>Adicionados escudos para Pilotos.
 
-- 执政官技能组重做
+- Reworked Archon's abilities.<br/>Habilidades do Arconte reformuladas.
 
-- 连杀GUI重做
+- Reworked killstreak GUI.<br/>GUI de sequências reformulada.
 
-- 核弹特效更新
+- Updated nuclear explosion effects.<br/>Efeitos de explosão nuclear atualizados.
 
-- 微小平衡性更改
+- Minor balance changes.<br/>Pequenas mudanças de equilíbrio.
 
-- 文档页彻底推翻重做
+- Completely rebuilt documentation pages.<br/>Páginas de documentação totalmente refeitas.
 
 ## 9.0
 
-- 新增Rotation服务器，轮换模式
+- Added Rotation server and rotating modes.<br/>Adicionado servidor Rotation e modos rotativos.
 
-> 更早的更新未被记录，懒得翻commit记录挨个补全，反正也没人会在乎
+> Earlier updates were not recorded. I am too lazy to go through the commit records and fill them all in; nobody cares anyway.
+>
+> Atualizações anteriores não foram registradas. Tenho preguiça de rever os commits e preencher tudo; de qualquer modo ninguém vai se importar.

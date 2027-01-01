@@ -1,164 +1,164 @@
-## 游戏模式改动
+## Game mode changes / Mudanças nos modos de jogo
 
 > [!NOTE|style:flat|label:Note]
-> 游戏模式基于[VoyageDB](https://github.com/DBmaoha)的[nessie.tempfix](https://github.com/DBmaoha/Super.Mixed.Game/tree/nessie-tempfix)修改得来！非常感谢！
+> Game modes are modified from [VoyageDB](https://github.com/DBmaoha)'s [nessie.tempfix](https://github.com/DBmaoha/Super.Mixed.Game/tree/nessie-tempfix). Many thanks! / Os modos de jogo derivam do [nessie.tempfix](https://github.com/DBmaoha/Super.Mixed.Game/tree/nessie-tempfix) de [VoyageDB](https://github.com/DBmaoha). Muito obrigado!
 
-### 消耗战
+### Attrition / Atrito
 
-#### 常规
+#### General / Geral
 
-单局时间12分钟，无分值最高限制
+12-minute matches, no score limit. / Partidas de 12 minutos, sem limite de pontuação.
 
-在开局时就允许生成所有ai（幽灵战士，潜行者，死神）
+All AI (Spectres, Stalkers, Reapers) may spawn from the start. / Toda a IA (Spectres, Stalkers, Reapers) pode surgir desde o início.
 
-#### 平衡
+#### Balance / Equilíbrio
 
-在比分差距过大时会隐式的降低劣势方分数获取难度
+When the score gap is large, the losing side secretly becomes easier to score with. / Quando a diferença de pontos é grande, a obtenção de pontos pela equipe em desvantagem é facilitada discretamente.
 
-#### 最后一分钟
+#### Final minute / Último minuto
 
-动态根据分差计算一个倍数，在最后一分钟时进行分数加倍获取
-
-----
-
-### 铁驭对铁驭
-
-#### 常规
-
-单局时间12分钟，无分值最高限制
-
-禁用铁驭强化卡
-
-铁驭会携带一块电池重生
-
-#### 平衡
-
-在比分差距过大时会隐式的降低劣势方分数获取难度
-
-#### 最后一分钟
-
-动态根据分差计算一个倍数，在最后一分钟时进行分数加倍获取
+Dynamically calculates a multiplier based on the score gap; during the final minute, score gains are multiplied. / Calcula dinamicamente um multiplicador com base na diferença de pontos; no último minuto, os pontos obtidos são multiplicados.
 
 ----
 
-### 强化据点
+### Pilots vs. Pilots / Pilotos contra Pilotos
 
-#### 常规
+#### General / Geral
 
-单局时间12分钟，分值最高8000分
+12-minute matches, no score limit. / Partidas de 12 minutos, sem limite de pontuação.
 
-允许生成ai（幽灵战士，潜行者，死神）
+Disables Pilot Boosts. / Desativa os Reforços de Pilotos.
 
-#### 平衡
+Pilots respawn carrying a battery. / Pilotos renascem portando uma bateria.
 
-在比分差距过大时会减慢优势方占领分数获取速度
+#### Balance / Equilíbrio
 
-#### 最后一分钟
+When the score gap is large, the losing side secretly becomes easier to score with. / Quando a diferença de pontos é grande, a obtenção de pontos pela equipe em desvantagem é facilitada discretamente.
 
-动态根据分差计算一个倍数，在最后一分钟时进行分数加倍获取
+#### Final minute / Último minuto
 
-----
-
-### 赏金追缉
-
-#### 常规
-
-单局时长12分钟，阵营金额最高限制10000
-
-NPC队伍中的泰坦无法被训牛
-
-#### 平衡
-
-分差较大时优势方会获得更少金钱
-
-#### 最后一分钟
-
-根据双方金额差距计算一个倍数，在最后一分钟时金额获取倍数增加
-
-银行立刻开启并可用
+Dynamically calculates a multiplier based on the score gap; during the final minute, score gains are multiplied. / Calcula dinamicamente um multiplicador com base na diferença de pontos; no último minuto, os pontos obtidos são multiplicados.
 
 ----
 
-### 边境战争
+### Amped Hardpoint / Ponto estratégico amplificado
 
-#### 常规
+#### General / Geral
 
-单局时长12分钟
+12-minute matches, score cap of 8000. / Partidas de 12 minutos, pontuação máxima de 8000.
 
-采集机血量改为80000，护盾血量改为20000
+AI (Spectres, Stalkers, Reapers) may spawn. / A IA (Spectres, Stalkers, Reapers) pode surgir.
 
-炮台血量改为20000，护盾血量改为2500
+#### Balance / Equilíbrio
 
-核爆，连杀奖励均能对采集机造成伤害，但不是1：1伤害（废话，真1：1伤害一个连杀直接炸了）
+When the score gap is large, the leading side earns capture points more slowly. / Quando a diferença de pontos é grande, a equipe em vantagem ganha pontos de captura mais lentamente.
 
-铁驭不再可以攻击采集机护盾，必须要下泰坦
+#### Final minute / Último minuto
 
-#### 平衡
-
-采集机血量差距过大时劣势方对优势方采集机造成的伤害增加
-
-#### 最后一分钟
-
-摧毁所有炮台，采集机护盾归零且不可再恢复
-
-未复活玩家立刻以泰坦形式重生，在场无泰坦玩家立刻召唤泰坦落地
+Dynamically calculates a multiplier based on the score gap; during the final minute, score gains are multiplied. / Calcula dinamicamente um multiplicador com base na diferença de pontos; no último minuto, os pontos obtidos são multiplicados.
 
 ----
 
-### 泰坦争斗
+### Bounty Hunt / Caça de recompensa
 
-#### 常规
+#### General / Geral
 
-单局时长12分钟，无分值最高限制
+12-minute matches; team money cap of 10000. / Partidas de 12 minutos; dinheiro máximo da equipe de 10000.
 
-击杀泰坦获取10分，击杀铁驭获取5分
+Titans on the NPC team cannot be rodeoed. / Titãs da equipe NPC não podem sofrer rodeio.
 
-泰坦可以在黄血时弹射，弹射后铁驭落地之前都未被打死则击杀方只获得十分泰坦击杀分
+#### Balance / Equilíbrio
 
-弹射后铁驭无法使用任何武器和技能，落地即死亡
+With a large score gap, the leading side earns less cash. / Com uma grande diferença de pontos, a equipe em vantagem recebe menos dinheiro.
 
-会不定时投放电池空投，打碎会蹦出4-6块电池
+#### Final minute / Último minuto
 
-#### 平衡
+Calculates a multiplier based on the difference between both teams' cash; increases the cash-gain multiplier in the final minute. / Calcula um multiplicador com base na diferença de dinheiro entre as equipes; aumenta o multiplicador de obtenção de dinheiro no último minuto.
 
-分值差距大时优势方分数获取减少
-
-取消九级帝王，帝王只能升级到最高3级
-
-#### 最后一分钟
-
-动态根据分差计算一个倍数，在最后一分钟时进行分数加倍获取
+The banks open immediately and are usable. / Os bancos abrem imediatamente e ficam disponíveis.
 
 ----
 
-### 夺旗
+### Frontier War / Guerra da Fronteira
 
-#### 常规
+#### General / Geral
 
-单局时长12分钟，取消重生冷却时间，分值最高5分
+12-minute matches. / Partidas de 12 minutos.
 
-铁驭会携带一块电池重生
+Harvester health set to 80000; shield health set to 20000. / Vida da Colheitadeira ajustada para 80000; vida do escudo para 20000.
 
-允许生成ai（幽灵战士，潜行者，死神）
+Turret health set to 20000; shield health set to 2500. / Vida das torretas ajustada para 20000; vida do escudo para 2500.
 
-从敌方基地夺取旗帜会获得核武泰坦
+Nuclear explosions and killstreak rewards can damage the Harvester, but not at a 1:1 damage ratio (obviously, otherwise one killstreak would destroy it). / Explosões nucleares e recompensas de sequência podem causar dano à Colheitadeira, mas não na proporção de 1:1 (obviamente, senão uma única sequência a destruiria).
 
-将旗帜成功夺回我方基地会获得巡弋飞弹
+Pilots can no longer damage the Harvester shield; they must call down a Titan. / Pilotos não podem mais danificar o escudo da Colheitadeira; precisam chamar um Titã.
 
-#### 最后一分钟
+#### Balance / Equilíbrio
 
-高亮所有玩家
+When Harvester health differs greatly, the disadvantaged side deals more damage to the leading side's Harvester. / Quando a diferença de vida das Colheitadeiras é grande, a equipe em desvantagem causa mais dano à Colheitadeira adversária.
+
+#### Final minute / Último minuto
+
+All turrets are destroyed, the Harvester shield falls to zero and cannot regenerate. / Todas as torretas são destruídas, o escudo da Colheitadeira cai a zero e não pode se regenerar.
+
+Dead players immediately respawn as Titans, while living players without one immediately call down their Titans. / Jogadores mortos renascem imediatamente como Titãs; jogadores vivos sem Titã chamam o seu imediatamente.
 
 ----
 
-### 猎杀标记
+### Titan Brawl / Briga de Titãs
 
-单局时长12分钟，分值最高12
+#### General / Geral
 
-铁驭会携带一块电池重生
+12-minute matches, no score limit. / Partidas de 12 minutos, sem limite de pontuação.
 
-成功击杀被标记玩家会获得一个核武泰坦
+Titan kills award 10 points; Pilot kills award 5 points. / Eliminar Titã concede 10 pontos; eliminar Piloto concede 5 pontos.
 
-#### 最后一分钟
+Titans may eject while doomed. If the Pilot survives until landing, the killer only gets the 10 Titan-kill points. / Titãs podem ejetar no estado condenado. Se o Piloto sobreviver até tocar o chão, quem o eliminou recebe apenas os 10 pontos pela eliminação do Titã.
 
-高亮所有玩家
+After ejection, the Pilot cannot use weapons or abilities and dies on landing. / Após ejetar, o Piloto não pode usar armas ou habilidades e morre ao tocar o chão.
+
+Battery airdrops occur periodically. Breaking one releases 4-6 batteries. / Entregas aéreas de baterias ocorrem periodicamente; destruir uma libera 4-6 baterias.
+
+#### Balance / Equilíbrio
+
+With a large score gap, the leading side receives fewer points. / Com uma grande diferença de pontos, a equipe em vantagem recebe menos pontos.
+
+Removes nine-tier Monarch: Monarch can only upgrade to tier 3. / Remove Monarca de nove níveis: a Monarca pode alcançar somente o nível 3.
+
+#### Final minute / Último minuto
+
+Dynamically calculates a multiplier based on the score gap; during the final minute, score gains are multiplied. / Calcula dinamicamente um multiplicador com base na diferença de pontos; no último minuto, os pontos obtidos são multiplicados.
+
+----
+
+### Capture the Flag / Capturar a bandeira
+
+#### General / Geral
+
+12-minute matches, no respawn cooldown, score cap of 5. / Partidas de 12 minutos, sem tempo de recarga para renascer, pontuação máxima de 5.
+
+Pilots respawn carrying a battery. / Pilotos renascem portando uma bateria.
+
+AI (Spectres, Stalkers, Reapers) may spawn. / A IA (Spectres, Stalkers, Reapers) pode surgir.
+
+Taking the flag from the enemy base awards a Nuclear Titan. / Capturar a bandeira da base inimiga concede um Titã Nuclear.
+
+Successfully returning the flag to the friendly base awards a cruise missile. / Entregar com sucesso a bandeira à base aliada concede um míssil de cruzeiro.
+
+#### Final minute / Último minuto
+
+Highlights all players. / Destaca todos os jogadores.
+
+----
+
+### Marked for Death / Marcado para morrer
+
+12-minute matches, score cap of 12. / Partidas de 12 minutos, pontuação máxima de 12.
+
+Pilots respawn carrying a battery. / Pilotos renascem portando uma bateria.
+
+Killing the marked player awards a Nuclear Titan. / Eliminar o jogador marcado concede um Titã Nuclear.
+
+#### Final minute / Último minuto
+
+Highlights all players. / Destaca todos os jogadores.

@@ -1,52 +1,58 @@
-> 其实我之前很想推广这个来着，我觉得很好玩
+> I really wanted to promote this before; I think it's fun. / Eu queria muito divulgar isto antes; acho divertido.
 
-## 炫彩聊天文字
+## Colorful chat text / Texto colorido no chat
 
-使用`! + 数字 + 空格`来指定你发送的文字的颜色，数字的范围在`0-15`
+Use `! + number + space` to specify the color of your message, using numbers `0-15`.
+<br/>Use `! + número + espaço` para especificar a cor da sua mensagem, utilizando números de `0-15`.
 
-> [!NOTE|style:flat|label:Note]
-> 请注意感叹号全半角，不要打开输入法输入感叹号
+> [!NOTE|style:flat|label:Note / Nota]
+> Pay attention to full-width versus half-width exclamation marks; use the ASCII character `!`, not one from the input method.
+>
+> Atenção à diferença entre pontos de exclamação de largura integral e meia largura; use o caractere ASCII `!`, não o do método de entrada.
 
-### 举例
+### Examples / Exemplos
 
 
-`!0 我是黑色`
+`!0 I am black / Sou preto`
 
-会在游戏中显示为
+It appears in-game as / Aparece no jogo como
 
-<font color="#000000">我是黑色</font>
-
-<br/>
-
-`!1 我是红色`
-
-会在游戏中显示为
-
-<font color="#aa0000">我是红色</font>
+<font color="#000000">I am black / Sou preto</font>
 
 <br/>
 
-`!0 我是黑色!1 我是红色!2 我是什么色`
+`!1 I am red / Sou vermelho`
 
-会在游戏中显示为
+It appears in-game as / Aparece no jogo como
 
-<font color="#000000">我是黑色</font><font color="#aa0000">我是红色</font><font color="#00aa00">我是什么色</font>
+<font color="#aa0000">I am red / Sou vermelho</font>
 
-## 特殊指令
+<br/>
 
-`!a `会随机一个颜色为所有添加了这个指令的文字应用
-`!r `会在每一个添加了这个指令的文字都随机一个颜色应用
+`!0 I am black / Sou preto!1 I am red / Sou vermelho!2 What color am I? / Qual é minha cor?`
 
-### 举例
+It appears in-game as / Aparece no jogo como
 
-`!a 我是随机色!0 我是黑色!a 我和前面的随机色颜色一样!`
+<font color="#000000">I am black / Sou preto</font><font color="#aa0000">I am red / Sou vermelho</font><font color="#00aa00">What color am I? / Qual é minha cor?</font>
 
-<div class="random-color" id="text">我是随机色</div><font color="#000000">我是黑色</font><div class="random-color" id="text2">我和前面的随机色颜色一样!</div>
+## Special commands / Comandos especiais
 
-<button onclick="applyRandomColor()">点我更改颜色</button>
+`!a ` randomly selects one color applied to all text segments using this command.
+<br/>`!a ` seleciona aleatoriamente uma cor aplicada a todos os trechos que usam esse comando.
 
-`!r 我是随机色!0 我是黑色!r 我是另一个随机色，和前面不一样！`
+`!r ` randomly selects a color independently for every text segment using this command.
+<br/>`!r ` seleciona uma cor aleatória, independentemente, para cada trecho que usa esse comando.
 
-<div class="random-color" id="text3">我是随机色</div><font color="#000000">我是黑色</font><div class="random-color" id="text4">我是另一个随机色，和前面不一样！</div>
+### Examples / Exemplos
 
-<button onclick="applyRandomColor2()">点我更改颜色</button>
+`!a I am random / Sou aleatório!0 I am black / Sou preto!a I share the first random color! / Tenho a mesma cor aleatória do primeiro trecho!`
+
+<div class="random-color" id="text">I am random / Sou aleatório</div><font color="#000000">I am black / Sou preto</font><div class="random-color" id="text2">I share the first random color! / Tenho a mesma cor aleatória do primeiro trecho!</div>
+
+<button onclick="applyRandomColor()">Click to change color / Clique para mudar a cor</button>
+
+`!r I am random / Sou aleatório!0 I am black / Sou preto!r I am another random color! / Sou outra cor aleatória!`
+
+<div class="random-color" id="text3">I am random / Sou aleatório</div><font color="#000000">I am black / Sou preto</font><div class="random-color" id="text4">I am another random color! / Sou outra cor aleatória!</div>
+
+<button onclick="applyRandomColor2()">Click to change color / Clique para mudar a cor</button>

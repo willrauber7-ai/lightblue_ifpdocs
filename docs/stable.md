@@ -1,28 +1,28 @@
 > [!TIP|style:flat|label:Tips]
-> Stable是这里的主要服务器，正如其名一样，此服务器可以保证最大限度的稳定，不过嘛，任何影响服务器性能的改动都被我砍掉了，包括一些有趣的，这也是为什么会有另一个叫Rotation的服务器
+> Stable is the main server. As its name implies, it prioritizes maximum stability. I cut all changes that affect server performance, including interesting ones; that is why another server called Rotation exists. / Stable é o servidor principal. Como o nome indica, prioriza o máximo de estabilidade. Removi todas as mudanças que afetam o desempenho do servidor, inclusive algumas interessantes; por isso existe outro chamado Rotation.
 >
-> 当然，也正因为稳定，Stable可以塞更多的人进来玩（当然也特别的乱，所以改成爽服了）
+> Thanks to its stability, Stable can host more players (and it is especially chaotic, so I turned it into a high-action server). / Graças à estabilidade, Stable pode receber mais jogadores (e também é bastante caótico, então o transformei em um servidor de ação intensa).
 >
-> 正如上所说，Stable是一个无脑爽服，我只保证不会有超模怪，其他数值是怎么爽怎么填
+> As noted, Stable is about simple, unrestricted fun. I only guarantee no overpowered builds; everything else is tuned for fun. / Como dito, Stable é diversão descompromissada. Garanto apenas que não haverá configurações exageradamente fortes; o restante é ajustado para diversão.
 
-### 常规
+### General / Geral
 
 > [!NOTE|style:flat|label:Note]
-> 随机换图功能采用将地图随机一个列表后顺序读取列表进行轮换，杜绝了经常随机到某个地图的情况
+> Random map rotation shuffles a map list and cycles through it sequentially, preventing the same map from being picked repeatedly. / A rotação aleatória de mapas embaralha uma lista de mapas e segue sua ordem, evitando a seleção repetida de um mapa.
 
-将训牛拆泰坦所需时间降低一倍（2.0秒 -> 1.0秒），在黄血时伤害降低到0.33倍
+Halves the time needed to dismantle a Titan with rodeo (2.0 s -> 1.0 s); against doomed Titans, damage decreases to 0.33×. / Reduz pela metade o tempo para desmontar um Titã com rodeio (2,0 s -> 1,0 s); contra Titãs condenados, o dano cai a 0,33×.
 
-> \*坏笑\*
+> \*Evil grin\* / \*Sorriso malévolo\*
 
-禁止Ai生成，2倍泰坦获取，分值进行过修改，使其贴近爽服
+AI spawning disabled, double Titan acquisition, modified score values for a high-action server. / Surgimento da IA desativado, obtenção de Titãs em dobro, valores de pontos modificados para um servidor de ação intensa.
 
-撤离阶段可以复活，撤离艇血量 27000（10格 + 2000） -> 80000（32格）
+Respawning is possible during evacuation; evac ship health 27000 (10 bars + 2000) -> 80000 (32 bars). / É possível renascer durante a evacuação; vida da nave de evacuação 27000 (10 barras + 2000) -> 80000 (32 barras).
 
 > [!TIP|style:flat|label:Tips]
-> 成功撤离后下一对局会随机获得连杀奖励
+> Successful evacuation grants a random killstreak reward in the next match. / Evacuar com sucesso concede uma recompensa de sequência aleatória na partida seguinte.
 
-开局时会随机刷新电池，第一次重生时会给予一颗电池
+Batteries spawn randomly at match start; a battery is granted on the first respawn. / Baterias aparecem aleatoriamente no início da partida; uma bateria é concedida no primeiro renascimento.
 
-在最后一分钟会根据双方分数差距进行分数获取加倍，**冲冲冲！**
+In the final minute, score gains are multiplied based on the gap between both teams. **Go, go, go!** / No último minuto, os pontos obtidos são multiplicados com base na diferença entre as equipes. **Avancem, avancem!**
 
-当分数差距较大时会隐式的降低劣势阵营分数的获取难度
+With a large score gap, scoring is secretly made easier for the disadvantaged faction. / Quando a diferença de pontos é grande, facilita-se discretamente a pontuação da equipe em desvantagem.

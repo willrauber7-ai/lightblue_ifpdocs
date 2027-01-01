@@ -1,60 +1,91 @@
-## 训牛术
+## Rodeo / Rodeio
 
-使用经典训牛术
+Uses the classic rodeo mechanic. / Usa a mecânica clássica de rodeio.
 
-> [!NOTE|style:flat|label:Note]
-> 经典训牛术由[VoyageDB](https://github.com/DBmaoha)修复并完善！在此感激不尽
+> [!NOTE|style:flat|label:Note / Nota]
+> Classic rodeo has been fixed and improved by [VoyageDB](https://github.com/DBmaoha)! Many thanks.
 >
-> 伤害通过算法平衡，所有武器（部分特殊武器另做平衡）<strong><font color="#17a2b8">拆一个血量为15000的泰坦所需的击杀时间都在2.0±0.2秒</font></strong>
-
-提高了泰坦训牛的有效范围，可以在更远的地方触发训牛攀爬
-
-当玩家训牛离机时，获得的离机速度增加，离机时按住的方向键朝向越靠近被训牛泰坦朝向则获得速度越小（最低0.6倍）
-
-> [!NOTE|style:flat|label:Note]
-> 参考了现实中人类通过下肢蹬离所获得的助力要比上肢推离所获得的助力大的多
-
-### 训牛逻辑基本介绍
-
-当被训牛时，敌方铁驭**总是会拔出泰坦的电池**
-
-> 如果铁驭已有电池，拔出来的电池会掉在地上
-
-在拔出电池后，铁驭可以掏枪攻击电池仓来快速的毁减泰坦
-
-如果无友方铁驭补给电池**（自己拿电池上机不行）**，则再次被训牛时敌方铁驭**不需要拔电池就可以直接掏枪**
-
-> 嗯。。。你可以自己脑补一下反应堆被扯开后队友拿着焊枪上去修，一定就是这样的！
-
-> [!ATTENTION|style:flat|label:Attention]
-> 电池被拔出后，会在你泰坦的名字后显示`反應爐外漏`，<strong><font color="#dc3545">所有人都能看到</font></strong>，小心行事！
-
-> [!TIP|style:flat|label:Tips]
-> 当你被训牛又没有电子烟幕时，可以尝试下机掏枪攻击正在训牛的铁驭，泰坦会配合你低头不乱动
-
-> [!NOTE|style:flat|label:Note]
-> 训牛术拔出电池时<strong><font color="#17a2b8">不再会打断隐身效果</font></strong>
+> Damage is algorithmically balanced; all weapons (some special weapons are balanced separately) have a <strong><font color="#17a2b8">kill time of 2.0±0.2 seconds when dismantling a Titan with 15000 health</font></strong>.
 >
-> 训牛术拔出电池的伤害<strong><font color="#17a2b8">会绕过护盾直接对机体造成伤害</font></strong>
+> O rodeio clássico foi corrigido e aperfeiçoado por [VoyageDB](https://github.com/DBmaoha)! Muito obrigado.
+>
+> O dano é equilibrado por algoritmo; todas as armas (algumas especiais são equilibradas separadamente) têm <strong><font color="#17a2b8">tempo de eliminação de 2,0±0,2 segundos ao desmontar um Titã com 15000 de vida</font></strong>.
 
-## 电池机制
+Increased the effective range of Titan rodeo; it is possible to initiate the climbing action farther away.
+<br/>O alcance efetivo do rodeio de Titãs foi aumentado; é possível iniciar a escalada a uma distância maior.
 
-绿电池回血1格 + 满盾，核心恢复40%
+When jumping off during rodeo, dismount velocity is increased. Holding a direction key closer to the direction the target Titan faces reduces the speed gained (minimum 0.6×).
+<br/>Ao saltar do Titã durante o rodeio, a velocidade de saída é aumentada. Quanto mais próxima a direção mantida nas teclas for daquela para a qual o Titã está voltado, menor será a velocidade adquirida (mínimo de 0,6×).
 
-黄电池回血1格 + 满盾，核心恢复20%
+> [!NOTE|style:flat|label:Note / Nota]
+> This references the real-life principle that pushing off with the legs produces much more force than pushing away with the arms.
+>
+> Isso se inspira no princípio real de que impulsionar-se com as pernas gera muito mais força do que usar os braços.
 
-> 黄电池可以将泰坦从毁减状态拉出
+### Basic rodeo logic / Introdução à lógica do rodeio
 
-泰坦死亡时若有未被拔出的电池则会掉落一颗电池
+When rodeoed, the enemy Pilot **always removes the Titan's battery**.
+<br/>Ao sofrer um rodeio, o Piloto inimigo **sempre remove a bateria do Titã**.
 
-> 50%概率为绿，50%概率为黄
+> If the Pilot already carries a battery, the removed battery drops on the ground. / Se o Piloto já tiver uma bateria, a bateria removida cai no chão.
 
-电池可以在`GUI菜单`内选择扔出
+After removing the battery, the Pilot can draw their weapon and attack the battery compartment to doom the Titan quickly.
+<br/>Após remover a bateria, o Piloto pode sacar sua arma e atacar o compartimento da bateria para levar rapidamente o Titã ao estado condenado.
 
-> [!TIP|style:flat|label:Tips]
-> 电池不仅可以在`GUI菜单`中选择丢弃，还可以在未打开GUI菜单时直接长按`泰坦辅助技能键（默认为G）`来快速丢弃电池
+Without a friendly Pilot replenishing the battery **(embarking with your own battery does not work)**, the next enemy rodeo Pilot **can draw their weapon directly without removing another battery**.
+<br/>Sem que um Piloto aliado reponha a bateria **(embarcar com uma bateria própria não funciona)**, o próximo Piloto inimigo a fazer rodeio **pode sacar sua arma sem precisar remover outra bateria**.
 
-> [!NOTE|style:flat|label:Note]
-> 如果找不到该按键可以去看 **设定 - 控制 - 按键对应** 内的`泰坦辅助技能`绑定的是什么
+> Well... imagine a reactor torn open and a teammate repairing it with a welding gun. Surely that is how it works!
+>
+> Bem... imagine um reator aberto e um aliado consertando-o com uma pistola de solda. Certamente é assim!
 
-> 我其实一直都非常不理解为什么原版TTF2不能扔出电池，难道这是[SCP-198](https://scp-wiki-cn.wikidot.com/scp-198)吗
+> [!ATTENTION|style:flat|label:Attention / Atenção]
+> After battery removal, `Reactor exposed / Reator exposto` will appear after your Titan's name. <strong><font color="#dc3545">Everybody can see it</font></strong>, so be careful!
+>
+> Após a remoção da bateria, `Reactor exposed / Reator exposto` será exibido depois do nome do seu Titã. <strong><font color="#dc3545">Todos podem vê-lo</font></strong>; tenha cuidado!
+
+> [!TIP|style:flat|label:Tips / Dicas]
+> If you're being rodeoed without Electric Smoke, try disembarking and firing at the rodeoing Pilot. The Titan cooperates by lowering its head and remaining still.
+>
+> Se estiver sofrendo um rodeio sem Fumaça Elétrica, tente desembarcar e atirar no Piloto montado. O Titã cooperará abaixando a cabeça e ficando parado.
+
+> [!NOTE|style:flat|label:Note / Nota]
+> Removing the battery during rodeo <strong><font color="#17a2b8">no longer interrupts cloaking</font></strong>.
+>
+> Rodeo battery-removal damage <strong><font color="#17a2b8">bypasses shields and damages the chassis directly</font></strong>.
+>
+> Remover a bateria durante o rodeio <strong><font color="#17a2b8">não interrompe mais a camuflagem</font></strong>.
+>
+> O dano causado pela remoção de uma bateria em rodeio <strong><font color="#17a2b8">ignora os escudos e atinge diretamente o chassi</font></strong>.
+
+## Battery mechanics / Mecânica das baterias
+
+Green battery restores 1 health bar + full shield, and 40% core.
+<br/>A bateria verde restaura 1 barra de vida + escudo completo e 40% do núcleo.
+
+Yellow battery restores 1 health bar + full shield, and 20% core.
+<br/>A bateria amarela restaura 1 barra de vida + escudo completo e 20% do núcleo.
+
+> Yellow batteries can pull a Titan out of the doomed state. / Baterias amarelas podem tirar um Titã do estado condenado.
+
+If a dying Titan still has an unremoved battery, it drops one.
+<br/>Se um Titã destruído ainda tiver uma bateria não removida, soltará uma.
+
+> 50% chance of green, 50% chance of yellow. / 50% de chance de verde, 50% de chance de amarela.
+
+Batteries can be selected and dropped in the `GUI menu`.
+<br/>As baterias podem ser selecionadas e descartadas no `menu GUI`.
+
+> [!TIP|style:flat|label:Tips / Dicas]
+> Besides selecting discard in the `GUI menu`, you can quickly discard a battery by holding the `Titan Utility key (default G)` while the menu is closed.
+>
+> Além de selecionar descarte no `menu GUI`, pode-se descartar rapidamente uma bateria mantendo pressionada a `tecla de habilidade utilitária do Titã (G por padrão)` com o menu fechado.
+
+> [!NOTE|style:flat|label:Note / Nota]
+> If you cannot find the key, check **Settings - Controls - Key Bindings**, under `Titan Utility`.
+>
+> Se não encontrar a tecla, consulte **Configurações - Controles - Ajuste de teclas**, em `Habilidade utilitária do Titã`.
+
+> I never understood why batteries cannot be dropped in vanilla TTF2. Could this be [SCP-198](https://scp-wiki-cn.wikidot.com/scp-198)?
+>
+> Nunca entendi por que as baterias não podem ser descartadas no TTF2 original. Será que isto é [SCP-198](https://scp-wiki-cn.wikidot.com/scp-198)?

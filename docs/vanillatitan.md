@@ -1,52 +1,73 @@
-> [!NOTE|style:flat|label:Note]
-> 一些名词解释：装甲单位指泰坦，死神，撤离艇这类大型实体，非装甲单位则指铁驭，步枪兵，幽灵战士，潜行者这一类的小型单位
+> [!NOTE|style:flat|label:Note / Nota]
+> Terminology: armored units are large entities such as Titans, Reapers and evacuation ships. Unarmored units are smaller entities such as Pilots, rifle Grunts, Spectres and Stalkers.
+>
+> Terminologia: unidades blindadas são entidades grandes como Titãs, Reapers e naves de evacuação. Unidades não blindadas são entidades menores, como Pilotos, soldados de infantaria, Spectres e Stalkers.
 
-## 原版泰坦改动
+## Vanilla Titan changes / Mudanças dos Titãs originais
 
-所有原版泰坦血量均增加一格，泰坦脱离战斗后会缓慢回盾
+All original Titans gain one health bar and slowly regenerate shields outside combat.
+<br/>Todos os Titãs originais ganham uma barra de vida e regeneram lentamente o escudo fora de combate.
 
-### 离子
+### Ion / Íon
 
-修复离子在未手持主武器的情况下 瞄准/取消瞄准 时再换回主武器会导致主武器的 瞄准/取消瞄准 函数没有被运行，会出现伤害和特效异常的问题
+Fixed damage and effects being abnormal after aiming/unaiming without the primary weapon equipped, then switching back to it without running the primary weapon's aim/unaim functions.
+<br/>Corrigidos dano e efeitos anormais após mirar/desmirar sem empunhar a arma principal e voltar a ela sem que as funções de mira fossem executadas.
 
-修复离子在按住镭射炮时扔出拌线后能量不足镭射炮最低使用条件但松开却依旧可以正常发射的BUG
+Fixed a bug where Ion could fire Laser Shot even below its minimum energy requirement if Tripwire was deployed while the shot was held and then released.
+<br/>Corrigido um bug que permitia ao Íon disparar o Tiro Laser mesmo abaixo da energia mínima exigida se o Fio de Armadilha fosse lançado enquanto o disparo estava pressionado, e depois liberado.
 
-### 烈焰
+### Scorch / Chamusco
 
-修复烈焰罐子在特定情况下点燃会有多倍伤害的BUG
+Fixed Scorch's gas canister dealing multiplied damage when ignited under certain conditions.
+<br/>Corrigido o dano multiplicado do recipiente de gás do Chamusco ao ser incendiado em determinadas condições.
 
-火焰核心对装甲单位伤害 4500 -> 3500  对非装甲单位伤害 300 -> 200
+Flame Core damage to armored units 4500 -> 3500 and unarmored units 300 -> 200.
+<br/>Dano do Núcleo de Chamas a unidades blindadas 4500 -> 3500 e não blindadas 300 -> 200.
 
-### 浪人
+### Ronin
 
-修复了浪人快速剑封的BUG，现在剑封时只有在经过了正常的冷却时间后才会开始格挡伤害
+Fixed rapid Sword Block bug: damage is now blocked only after the normal cooldown has passed.
+<br/>Corrigido o bug do Bloqueio de Espada rápido: agora o dano só é bloqueado após o tempo normal de recarga.
 
-浪人剑核心开启时每当挥剑一次都减少3秒核心剩余时间
+During Sword Core, each sword swing reduces remaining core time by 3 seconds.
+<br/>Durante o Núcleo de Espada, cada golpe de espada reduz a duração restante do núcleo em 3 segundos.
 
-浪人装备"高地战士"：核心期间每挥剑一次只减少2秒核心剩余时间
+Ronin with "Highlander": each sword swing during the core reduces remaining time by only 2 seconds.
+<br/>Ronin com "Highlander": cada golpe de espada durante o núcleo reduz a duração restante em apenas 2 segundos.
 
-浪人剑封减伤 70% -> 50%  核心期间剑封减伤 85% -> 70%
+Sword Block damage reduction 70% -> 50%; during core, Sword Block damage reduction 85% -> 70%.
+<br/>Redução de dano do Bloqueio de Espada 70% -> 50%; durante o núcleo, redução de dano do Bloqueio de Espada 85% -> 70%.
 
-### 军团
+### Legion / Legião
 
-修复军团可以保存强大火力的BUG
+Fixed Legion's ability to store Power Shot.
+<br/>Corrigida a possibilidade de Legião armazenar o Disparo Potente.
 
-> 现在的强大火力按下后在成功射击之前都不会开始恢复充能
+> After pressing Power Shot, it does not start recharging until a successful shot.
+>
+> Após pressionar Disparo Potente, ele não começa a recarregar até um disparo bem-sucedido.
 
-### 帝王
+### Monarch / Monarca
 
-帝王装备"逝者生存"：毁减时血量提升至5000（二格），吃到任何电池都会脱离黄血
+"Survival of the Fittest" kit: doomed health increased to 5000 (two bars); any battery removes the doomed state.
+<br/>Kit "Sobrevivência do mais apto": vida no estado condenado aumentada para 5000 (duas barras); qualquer bateria remove esse estado.
 
-帝王装备"防护罩放大器"：能量吸收防护罩增大 25% -> 100% 并对友军恢复量也增加 100%
+"Shield Amplifier" kit: Energy Siphon shield gain increased 25% -> 100%, and restoration to friendly units increased by 100%.
+<br/>Kit "Amplificador de Escudo": obtenção de escudo por Sifão de Energia aumentada 25% -> 100%, e restauração de aliados aumentada em 100%.
 
-帝王装备"能量盗取"：处决获得的电池只加20%核心，半格血
+"Energy Thief" kit: execution batteries now grant only 20% core and half a health bar.
+<br/>Kit "Ladrão de Energia": baterias de execuções agora concedem apenas 20% do núcleo e meia barra de vida.
 
-帝王升级顺序为先升级你选择的三个自定义升级，随后按照顺序每两个核心升级一次直到九级
+Monarch first gains the three chosen custom upgrades. Subsequently, every two cores add the next upgrade in sequence, up to tier nine.
+<br/>A Monarca recebe primeiro as três melhorias personalizadas escolhidas. Depois, a cada dois núcleos, recebe a próxima melhoria em sequência, até o nível nove.
 
-> 升级时遇到已经升级的升级会直接跳到下一个升级
+> Already acquired upgrades are skipped. / Melhorias já adquiridas são puladas.
 
-帝王涡旋电烟对非装甲单位dps 90 -> 60 对装甲单位dps 1350 -> 800
+Maelstrom Electric Smoke DPS vs unarmored units 90 -> 60; vs armored units 1350 -> 800.
+<br/>DPS da Fumaça Elétrica Maelstrom contra unidades não blindadas 90 -> 60; contra blindadas 1350 -> 800.
 
-帝王XO16的加速器升级不再对伤害进行增大，对装甲单位伤害近距离 120 -> 100 远距离 100 -> 80
+Monarch's XO16 Accelerator upgrade no longer increases damage; damage to armored units at close range 120 -> 100, at long range 100 -> 80.
+<br/>A melhoria Acelerador da XO16 da Monarca não aumenta mais o dano; dano contra blindados de perto 120 -> 100, de longe 100 -> 80.
 
-帝王没有血量增加，血量为10000（4格），如果升级了高级崽种那么血量为15000（6格）
+Monarch gains no extra health, remaining at 10000 (4 bars), or 15000 (6 bars) with Superior Chassis.
+<br/>A Monarca não recebe vida adicional, ficando com 10000 (4 barras), ou 15000 (6 barras) com Chassi Superior.

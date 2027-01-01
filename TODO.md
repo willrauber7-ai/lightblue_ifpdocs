@@ -1,24 +1,26 @@
-## TODO
+## TODO / A fazer
 
-- [ ] amp leeched spectre
+- [ ] amp leeched spectre / amplificar Spectre hackeado
 
-- [ ] try add reaper hacking
+- [ ] try add reaper hacking / tentar adicionar hacking de Reaper
 
-- [ ] 增加野兽（字面意思）
+- [ ] Add beasts (literally) / Adicionar feras (literalmente)
 
-- [ ] 实现vtol
+- [ ] Implement VTOL / Implementar VTOL
 
-- [ ] 地图内交互
+- [ ] Map interactions / Interações no mapa
 
-- [ ] 客制化武器更改damagesourceid
+- [ ] Change custom weapon damagesourceid / Alterar damagesourceid das armas personalizadas
 
-使用滑索的幻影放置来替换scp018和轨道打击的交付
+Use the zipline placement ghost to replace the delivery of SCP-018 and orbital strikes.
+<br/>Usar o fantasma de posicionamento da tirolesa para substituir a entrega de SCP-018 e dos ataques orbitais.
 
-重写autoshutdown，增加onshutdowncallback和customshutdowntimewhenempty
+Rewrite autoshutdown, add onshutdowncallback and customshutdowntimewhenempty.
+<br/>Reescrever autoshutdown, adicionar onshutdowncallback e customshutdowntimewhenempty.
 
-prop hunt模式
+Prop hunt mode / Modo prop hunt
 
-通过mapedit做竞速模式
+Create racing mode through mapedit / Criar modo de corrida com mapedit
 
 sh_loadouts_common
 

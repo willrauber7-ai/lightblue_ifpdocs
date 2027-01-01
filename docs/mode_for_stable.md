@@ -1,121 +1,121 @@
-## 游戏模式改动
+## Game mode changes / Mudanças nos modos de jogo
 
-### 消耗战
+### Attrition / Atrito
 
-#### 常规
+#### General / Geral
 
-单局时间16分钟，无分值最高限制
+16-minute matches, no score limit. / Partidas de 16 minutos, sem limite de pontuação.
 
-#### 平衡
+#### Balance / Equilíbrio
 
-在比分差距过大时会隐式的降低劣势方分数获取难度
+When the score gap is large, the losing side secretly becomes easier to score with. / Quando a diferença de pontos é grande, a obtenção de pontos pela equipe em desvantagem é facilitada discretamente.
 
-#### 最后一分钟
+#### Final minute / Último minuto
 
-动态根据分差计算一个倍数，在最后一分钟时进行分数加倍获取
-
-----
-
-### 铁驭对铁驭
-
-#### 常规
-
-单局时间16分钟，分值最高8000分
-
-#### 平衡
-
-在比分差距过大时会隐式的降低劣势方分数获取难度
-
-#### 最后一分钟
-
-动态根据分差计算一个倍数，在最后一分钟时进行分数加倍获取
+Dynamically calculates a multiplier based on the score gap; during the final minute, score gains are multiplied. / Calcula dinamicamente um multiplicador com base na diferença de pontos; no último minuto, os pontos obtidos são multiplicados.
 
 ----
 
-### 强化据点
+### Pilots vs. Pilots / Pilotos contra Pilotos
 
-#### 常规
+#### General / Geral
 
-单局时间12分钟，无分值最高限制
+16-minute matches, score cap of 8000. / Partidas de 16 minutos, pontuação máxima de 8000.
 
-#### 平衡
+#### Balance / Equilíbrio
 
-在比分差距过大时会减慢优势方占领分数获取速度
+When the score gap is large, the losing side secretly becomes easier to score with. / Quando a diferença de pontos é grande, a obtenção de pontos pela equipe em desvantagem é facilitada discretamente.
 
-#### 最后一分钟
+#### Final minute / Último minuto
 
-动态根据分差计算一个倍数，在最后一分钟时进行分数加倍获取
-
-----
-
-### 边境战争
-
-#### 常规
-
-单局时长16分钟
-
-采集机血量改为160000，护盾血量改为20000
-
-炮台血量改为20000，护盾血量改为2500
-
-#### 平衡
-
-采集机血量差距过大时劣势方对优势方采集机造成的伤害增加
-
-#### 最后一分钟
-
-摧毁所有炮台，采集机护盾归零且不可再恢复
-
-未复活玩家立刻以泰坦形式重生，在场无泰坦玩家立刻召唤泰坦落地
+Dynamically calculates a multiplier based on the score gap; during the final minute, score gains are multiplied. / Calcula dinamicamente um multiplicador com base na diferença de pontos; no último minuto, os pontos obtidos são multiplicados.
 
 ----
 
-### 泰坦争斗
+### Amped Hardpoint / Ponto estratégico amplificado
 
-#### 常规
+#### General / Geral
 
-单局时长10分钟，无分值最高限制
+12-minute matches, no score limit. / Partidas de 12 minutos, sem limite de pontuação.
 
-击杀泰坦获取10分，击杀铁驭获取5分
+#### Balance / Equilíbrio
 
-泰坦可以在黄血时弹射，弹射后铁驭落地之前都未被打死则击杀方只获得十分泰坦击杀分
+When the score gap is large, the leading side earns capture points more slowly. / Quando a diferença de pontos é grande, a equipe em vantagem ganha pontos de captura mais lentamente.
 
-弹射后铁驭无法使用任何武器和技能，落地即死亡
+#### Final minute / Último minuto
 
-#### 平衡
-
-分值差距大时优势方分数获取减少
-
-取消九级帝王，帝王只能升级到最高3级
-
-#### 最后一分钟
-
-动态根据分差计算一个倍数，在最后一分钟时进行分数加倍获取
+Dynamically calculates a multiplier based on the score gap; during the final minute, score gains are multiplied. / Calcula dinamicamente um multiplicador com base na diferença de pontos; no último minuto, os pontos obtidos são multiplicados.
 
 ----
 
-### 夺旗
+### Frontier War / Guerra da Fronteira
 
-#### 常规
+#### General / Geral
 
-单局时长10分钟，取消重生冷却时间，分值最高5分
+16-minute matches. / Partidas de 16 minutos.
 
-从敌方基地夺取旗帜会获得核武泰坦
+Harvester health set to 160000; shield health set to 20000. / Vida da Colheitadeira ajustada para 160000; vida do escudo para 20000.
 
-将旗帜成功夺回我方基地会获得巡弋飞弹
+Turret health set to 20000; shield health set to 2500. / Vida das torretas ajustada para 20000; vida do escudo para 2500.
 
-#### 最后一分钟
+#### Balance / Equilíbrio
 
-未复活玩家立刻以泰坦形式重生，在场无泰坦玩家立刻召唤泰坦落地
+When Harvester health differs greatly, the disadvantaged side deals more damage to the leading side's Harvester. / Quando a diferença de vida das Colheitadeiras é grande, a equipe em desvantagem causa mais dano à Colheitadeira adversária.
+
+#### Final minute / Último minuto
+
+All turrets are destroyed, the Harvester shield falls to zero and cannot regenerate. / Todas as torretas são destruídas, o escudo da Colheitadeira cai a zero e não pode se regenerar.
+
+Dead players immediately respawn as Titans, while living players without one immediately call down their Titans. / Jogadores mortos renascem imediatamente como Titãs; jogadores vivos sem Titã chamam o seu imediatamente.
 
 ----
 
-### 猎杀标记
+### Titan Brawl / Briga de Titãs
 
-单局时长12分钟，分值最高16分
+#### General / Geral
 
-成功击杀被标记玩家会获得一个核武泰坦
+10-minute matches, no score limit. / Partidas de 10 minutos, sem limite de pontuação.
 
-#### 最后一分钟
+Titan kills award 10 points; Pilot kills award 5 points. / Eliminar Titã concede 10 pontos; eliminar Piloto concede 5 pontos.
 
-高亮所有玩家
+Titans may eject while doomed. If the Pilot survives until landing, the killer only gets the 10 Titan-kill points. / Titãs podem ejetar no estado condenado. Se o Piloto sobreviver até tocar o chão, quem o eliminou recebe apenas os 10 pontos pela eliminação do Titã.
+
+After ejection, the Pilot cannot use weapons or abilities and dies on landing. / Após ejetar, o Piloto não pode usar armas ou habilidades e morre ao tocar o chão.
+
+#### Balance / Equilíbrio
+
+With a large score gap, the leading side receives fewer points. / Com uma grande diferença de pontos, a equipe em vantagem recebe menos pontos.
+
+Removes nine-tier Monarch: Monarch can only upgrade to tier 3. / Remove Monarca de nove níveis: a Monarca pode alcançar somente o nível 3.
+
+#### Final minute / Último minuto
+
+Dynamically calculates a multiplier based on the score gap; during the final minute, score gains are multiplied. / Calcula dinamicamente um multiplicador com base na diferença de pontos; no último minuto, os pontos obtidos são multiplicados.
+
+----
+
+### Capture the Flag / Capturar a bandeira
+
+#### General / Geral
+
+10-minute matches, no respawn cooldown, score cap of 5. / Partidas de 10 minutos, sem tempo de recarga para renascer, pontuação máxima de 5.
+
+Taking the flag from the enemy base awards a Nuclear Titan. / Capturar a bandeira da base inimiga concede um Titã Nuclear.
+
+Successfully returning the flag to the friendly base awards a cruise missile. / Entregar com sucesso a bandeira à base aliada concede um míssil de cruzeiro.
+
+#### Final minute / Último minuto
+
+Dead players immediately respawn as Titans, while living players without one immediately call down their Titans. / Jogadores mortos renascem imediatamente como Titãs; jogadores vivos sem Titã chamam o seu imediatamente.
+
+----
+
+### Marked for Death / Marcado para morrer
+
+12-minute matches, score cap of 16. / Partidas de 12 minutos, pontuação máxima de 16.
+
+Killing the marked player awards a Nuclear Titan. / Eliminar o jogador marcado concede um Titã Nuclear.
+
+#### Final minute / Último minuto
+
+Highlights all players. / Destaca todos os jogadores.

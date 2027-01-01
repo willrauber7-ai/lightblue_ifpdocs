@@ -1,225 +1,226 @@
-> [!NOTE|style:flat|label:Note]
-> 你可以在[更聪明的边境防御](docs/smartfd.md)或者前缀带有`[SL+无限火力]`的服务器中体验到带神盾升级的客制化泰坦
+> [!NOTE|style:flat|label:Note / Nota]
+> You can experience custom Titans with Aegis upgrades in [Smarter Frontier Defense](docs/smartfd.md) or servers prefixed `[SL+无限火力]` (SL+Infinite Firepower).
+>
+> Você pode experimentar Titãs personalizados com melhorias Aegis na [Defesa da Fronteira mais inteligente](docs/smartfd.md) ou em servidores com o prefixo `[SL+无限火力]` (SL+Poder de Fogo Infinito).
 
-### 执政官
+### Archon / Arconte
 
-##### 共晶电容器
+##### Eutectic Capacitor / Capacitor eutético
 
-- 主武器的伤害被加强，且不需要蓄满即可发射
+- Main weapon deals more damage and can fire before fully charged.<br/>A arma principal causa mais dano e pode disparar antes da carga completa.
 
-##### 机身升级
+##### Chassis Upgrade / Melhoria do chassi
 
-- 增加执政官的生命值
+- Increases Archon's health.<br/>Aumenta a vida do Arconte.
 
-##### 护盾超频组件
+##### Shield Overclock Module / Módulo de sobrecarga do escudo
 
-- 增加被动式防护罩的生命值，在受到伤害时会减少更少的充能
+- Increases passive shield health; incoming damage consumes less charge.<br/>Aumenta a vida do escudo passivo; o dano recebido consome menos carga.
 
-##### 磁力稳定器扩充
+##### Extended Magnetic Stabilizer / Estabilizador magnético expandido
 
-- 可发射两枚电浆爆破弹
+- Can fire two Plasma Blast Grenades.<br/>Pode disparar duas Granadas de Explosão de Plasma.
 
-##### 感应电场抑制系统
+##### Induction Field Suppressor / Supressor de campo elétrico indutivo
 
-- 大幅度增加电磁陷阱对泰坦造成的伤害
+- Greatly increases Electromagnetic Trap damage against Titans.<br/>Aumenta bastante o dano da Armadilha Eletromagnética contra Titãs.
 
-##### 防护罩升级
+##### Shield Upgrade / Melhoria do escudo
 
-- 增加执政官的最大防护罩
+- Increases Archon's maximum shields.<br/>Aumenta o escudo máximo do Arconte.
 
-##### 超载喷注系统
+##### Overload Injection System / Sistema de injeção de sobrecarga
 
-- 核心会多发射两道电弧波并造成更多伤害
-
-<br/>
-
-### 野牛
-
-##### 动能强化器
-
-- 野牛拳伤害大幅度提升并支持溅射伤害周围泰坦，当击中敌人时会恢复少许护盾
-
-##### 机身升级
-
-- 增加野牛的生命值
-
-##### 弹性储能装置
-
-- 大幅降低野牛突刺的冷却时间
-
-##### 护盾通量线圈
-
-- 跟随护盾现在支持全方位保护
-
-##### 电弧弦投射器
-
-- 野牛的电磁钩爪会对敌人造成伤害并瘫痪较长时间
-
-##### 防护罩升级
-
-- 增加野牛的最大防护罩
-
-##### 微型立体核弹
-
-- 野牛核心伤害大幅度加强，范围增大
+- Core fires two extra Arc Waves and deals more damage.<br/>O núcleo dispara duas Ondas de Arco adicionais e causa mais dano.
 
 <br/>
 
-### 野兽四号
+### Bison / Bisão
 
-##### 喷注发射器
+##### Kinetic Enhancer / Amplificador cinético
 
-- 四段火箭射速加快，并拥有更多的弹容量
+- Bison Punch damage is greatly increased, with splash damage against nearby Titans. Restores a little shield on hit.<br/>O dano do Soco do Bisão aumenta bastante, com dano em área contra Titãs próximos. Restaura um pouco do escudo ao atingir inimigos.
 
-##### 机身升级
+##### Chassis Upgrade / Melhoria do chassi
 
-- 增加野兽四号的生命值
+- Increases Bison's health.<br/>Aumenta a vida do Bisão.
 
-##### 动能压缩器
+##### Elastic Energy Storage / Armazenamento de energia elástica
 
-- 牵引护盾拥有更低的冷却时间，并可以发射两次
+- Greatly reduces Bison Charge cooldown.<br/>Reduz bastante a recarga da Investida do Bisão.
 
-##### 质量纠缠装置
+##### Shield Flux Coil / Bobina de fluxo do escudo
 
-- 重力节点会吸入更远的敌人并拥有更长的持续时间
+- Following Shield protects in all directions.<br/>O Escudo Seguidor protege em todas as direções.
 
-##### 惯性稳定器
+##### Arc Grapple Projector / Projetor de arpão de arco
 
-- 野兽的偏移回溯更快恢复充能，使用时即刻传送，记录的位置不再有保质期
+- Bison's electromagnetic grapple deals damage and disables enemies longer.<br/>O arpão eletromagnético do Bisão causa dano e incapacita inimigos por mais tempo.
 
-##### 防护罩升级
+##### Shield Upgrade / Melhoria do escudo
 
-- 增加野兽四号的最大防护罩
+- Increases Bison's maximum shields.<br/>Aumenta o escudo máximo do Bisão.
 
-##### 希格斯粒子锚
+##### Miniature Volumetric Nuke / Bomba nuclear volumétrica em miniatura
 
-- 重力核心吸入范围更大并能造成更多的伤害
-
-
-<br/>
-
-### 游侠
-
-##### 磁场发生器
-
-- 游侠发射的榴弹伤害增强并拥有磁力，会自动吸附最近的装甲单位
-
-##### 机身升级
-
-- 增加游侠的生命值
-
-##### 电弧磁场约束器
-
-- 大幅度提升游侠电弧场的对装甲单位伤害
-
-##### 扩容导弹架
-
-- 提升同步飞弹单次发射的数量
-
-##### 耐力增强装置
-
-- 游侠剑封消耗速度降低
-
-##### 防护罩升级
-
-- 增加游侠的最大防护罩
-
-##### 通量线圈
-
-- 冲刺核心持续时间延长一倍
+- Bison's core damage and radius are greatly increased.<br/>O dano e o raio do núcleo do Bisão aumentam bastante.
 
 <br/>
 
-### 天图
+### Brute 4
 
-##### 弹药袋
+##### Injection Launcher / Lançador por injeção
 
-- 天图主武器提升弹药容量，并增加爆炸伤害
+- Quad Rockets fire faster and have a larger magazine.<br/>Os Foguetes Quádruplos disparam mais rápido e têm um carregador maior.
 
-##### 机身升级
+##### Chassis Upgrade / Melhoria do chassi
 
-- 增加天图的生命值
+- Increases Brute 4's health.<br/>Aumenta a vida do Brute 4.
 
-##### 线圈继电器
+##### Kinetic Compressor / Compressor cinético
 
-- 线圈重载现在可以支持发射两个弹匣的量
+- Traction Shield has shorter cooldown and two charges.<br/>O Escudo de Tração tem recarga menor e duas cargas.
 
-##### 护盾发生器扩展模块
+##### Mass Entanglement Device / Dispositivo de entrelaçamento de massa
 
-- 天图彩虹护盾冷却时间更短
+- Gravity Node pulls enemies from farther away and lasts longer.<br/>O Nódulo Gravitacional atrai inimigos a uma distância maior e dura mais.
 
-##### 信号放大器
+##### Inertial Stabilizer / Estabilizador inercial
 
-- 被天图标记的敌人受到的伤害更多，并且标记持续时间更长
+- Brute's Phase Recall recharges faster, teleports immediately, and stores the position indefinitely.<br/>O Retorno de Fase do Brute recarrega mais depressa, teleporta imediatamente e mantém a posição registrada sem expiração.
 
-##### 防护罩升级
+##### Shield Upgrade / Melhoria do escudo
 
-- 增加天图的最大防护罩
+- Increases Brute 4's maximum shields.<br/>Aumenta o escudo máximo do Brute 4.
 
-##### 核心注能装置
+##### Higgs Particle Anchor / Âncora de partículas de Higgs
 
-- 破坏核心开启时可以造成更高的伤害，并拥有更长持续时间
-
-<br/>
-
-### 巨妖
-
-##### 强化装药
-
-- 龙息弹碎裂的小碎片伤害提升，碎片的燃烧时间大幅增加，弹药仓升级至三发
-
-##### 机身升级
-
-- 增加巨妖的生命值
-
-##### 护盾增量器
-
-- 穹顶护盾生命值提升，持续时间更长
-
-##### 约束范围提升装置
-
-- 投掷型电子烟幕范围扩大，持续时间更长
-
-##### 玻色力场稳固装置
-
-- 球状闪电可以同时发射三个
-
-##### 防护罩升级
-
-- 增加巨妖的最大防护罩
-
-##### 核心继电器
-
-- 护盾核心持续时间翻倍
+- Gravity Core has wider range and deals more damage.<br/>O Núcleo Gravitacional tem alcance de atração maior e causa mais dano.
 
 <br/>
 
-### 远征
+### Ranger / Patrulheiro
 
-##### 强化电荷发生器
+##### Magnetic Field Generator / Gerador de campo magnético
 
-- 强化电子烟幕，对泰坦和铁驭造成更多伤害，持续更长时间
+- Ranger's magnetic grenades deal more damage and attach automatically to the nearest armored unit.<br/>O dano das granadas magnéticas do Patrulheiro aumenta; elas aderem automaticamente à unidade blindada mais próxima.
 
-##### 机身升级
+##### Chassis Upgrade / Melhoria do chassi
 
-- 增加远征的生命值
+- Increases Ranger's health.<br/>Aumenta a vida do Patrulheiro.
 
-##### XO-16加速器
+##### Arc Magnetic Confinement / Confinamento magnético de arco
 
-- 在XO-16上安装加速器改装并提升其最高射速与伤害
+- Greatly increases Ranger's Arc Field damage against armored units.<br/>Aumenta bastante o dano do Campo de Arco do Patrulheiro contra unidades blindadas.
 
-##### 飞弹架
+##### Expanded Missile Rack / Suporte de mísseis ampliado
 
-- 加强飞弹的伤害和降低恢复时间
+- Increases the number of synchronized missiles launched at once.<br/>Aumenta a quantidade de mísseis sincronizados lançados de uma só vez.
 
-##### 反应式护盾发生器
+##### Endurance Enhancer / Amplificador de resistência
 
-- 涡旋防护罩伤害极大加强并延长持续时间
+- Ranger's Sword Block drains more slowly.<br/>O Bloqueio de Espada do Patrulheiro consome carga mais lentamente.
 
-##### 防护罩升级
+##### Shield Upgrade / Melhoria do escudo
 
-- 增加远征的最大防护罩
+- Increases Ranger's maximum shields.<br/>Aumenta o escudo máximo do Patrulheiro.
 
-##### 爆发储能
+##### Flux Coil / Bobina de fluxo
 
-- 爆发核心持续时间更长
+- Doubles Dash Core duration.<br/>Dobra a duração do Núcleo de Investida.
+
+<br/>
+
+### Atlas
+
+##### Ammo Pouch / Bolsa de munição
+
+- Increases Atlas' main weapon ammo capacity and explosion damage.<br/>Aumenta a capacidade de munição e o dano explosivo da arma principal de Atlas.
+
+##### Chassis Upgrade / Melhoria do chassi
+
+- Increases Atlas' health.<br/>Aumenta a vida de Atlas.
+
+##### Coil Relay / Relé de bobina
+
+- Coil Overload supports firing two magazines.<br/>A Sobrecarga de Bobina permite disparar dois carregadores.
+
+##### Shield Generator Expansion Module / Módulo de expansão do gerador de escudo
+
+- Atlas' Rainbow Shield cooldown is shorter.<br/>A recarga do Escudo Arco-Íris de Atlas é menor.
+
+##### Signal Amplifier / Amplificador de sinal
+
+- Enemies marked by Atlas take more damage and remain marked longer.<br/>Inimigos marcados por Atlas recebem mais dano e permanecem marcados por mais tempo.
+
+##### Shield Upgrade / Melhoria do escudo
+
+- Increases Atlas' maximum shields.<br/>Aumenta o escudo máximo de Atlas.
+
+##### Core Infusion Module / Módulo de infusão de núcleo
+
+- Destruction Core deals more damage and lasts longer.<br/>O Núcleo de Destruição causa mais dano e dura mais.
+
+<br/>
+
+### Kraken
+
+##### Enhanced Charge / Carga reforçada
+
+- Dragon's Breath ammunition fragments deal more damage and burn much longer; magazine increased to three rounds.<br/>Os fragmentos da munição Sopro de Dragão causam mais dano e queimam por muito mais tempo; o carregador aumenta para três disparos.
+
+##### Chassis Upgrade / Melhoria do chassi
+
+- Increases Kraken's health.<br/>Aumenta a vida do Kraken.
+
+##### Shield Amplifier / Amplificador de escudo
+
+- Dome Shield has more health and lasts longer.<br/>O Escudo de Domo tem mais vida e dura mais.
+
+##### Confinement Range Enhancer / Amplificador de alcance de confinamento
+
+- Throwable Electric Smoke covers a wider area and lasts longer.<br/>A Fumaça Elétrica arremessável cobre uma área maior e dura mais.
+
+##### Bose Force Field Stabilizer / Estabilizador de campo de força de Bose
+
+- Can fire three Ball Lightnings at once.<br/>Pode lançar três Relâmpagos Globulares ao mesmo tempo.
+
+##### Shield Upgrade / Melhoria do escudo
+
+- Increases Kraken's maximum shields.<br/>Aumenta o escudo máximo do Kraken.
+
+##### Core Relay / Relé de núcleo
+
+- Doubles Shield Core duration.<br/>Dobra a duração do Núcleo de Escudo.
+
+<br/>
+
+### Expedition / Expedição
+
+##### Enhanced Charge Generator / Gerador de carga reforçado
+
+- Improved Electric Smoke deals more damage to Titans and Pilots and lasts longer.<br/>A Fumaça Elétrica reforçada causa mais dano a Titãs e Pilotos e dura mais.
+
+##### Chassis Upgrade / Melhoria do chassi
+
+- Increases Expedition's health.<br/>Aumenta a vida do Expedição.
+
+##### XO-16 Accelerator / Acelerador XO-16
+
+- Installs Accelerator on the XO-16 and increases maximum fire rate and damage.<br/>Instala a melhoria Acelerador na XO-16 e aumenta a cadência máxima e o dano.
+
+##### Missile Rack / Suporte de mísseis
+
+- Increases missile damage and reduces recharge time.<br/>Aumenta o dano dos mísseis e reduz o tempo de recarga.
+
+##### Reactive Shield Generator / Gerador de escudo reativo
+
+- Vortex Shield damage is greatly increased and it lasts longer.<br/>O dano do Escudo de Vórtice aumenta bastante e ele dura mais.
+
+##### Shield Upgrade / Melhoria do escudo
+
+- Increases Expedition's maximum shields.<br/>Aumenta o escudo máximo do Expedição.
+
+##### Burst Energy Storage / Armazenamento de energia de rajada
+
+- Burst Core lasts longer.<br/>O Núcleo de Rajada dura mais.

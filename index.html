@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <title></title>
@@ -14,52 +14,52 @@
 </head>
 
 <body>
-  <div id="app">Loading...<br/><br/>如果长时间卡在此页面可能是浏览器版本过低或者不支持<br/>当然也有可能是你网不好😇</div>
+  <div id="app">Loading... / <span lang="pt-BR">Carregando...</span><br/><br/>If this page takes a long time to load, your browser may be outdated or unsupported.<br/><span lang="pt-BR">Se esta página demorar para carregar, seu navegador pode estar desatualizado ou não ser compatível.</span><br/>Of course, your connection could also be poor 😇<br/><span lang="pt-BR">Claro, a conexão também pode estar ruim 😇</span></div>
   <script>
     window.$docsify = {
-		// 项目名称
+		// Project name / Nome do projeto
 		name: '',
-		// 仓库地址，点击右上角的Github章鱼猫图标会跳转到此地址
+		// Repository URL; click the GitHub Octocat in the upper right to visit / URL do repositório; clique no Octocat do GitHub no canto superior direito
 		repo: 'https://github.com/LightBlueCube/ifpdocs',
-		// 启用侧边栏，作为Wiki的目录
+		// Enable the sidebar as the wiki contents / Habilitar a barra lateral como índice do wiki
 		loadSidebar: true,
-		// 侧边栏文件，默认加载的是项目根目录下的_sidebar.md文件
+		// Sidebar file; default is _sidebar.md at the project root / Arquivo da barra lateral; o padrão é _sidebar.md na raiz do projeto
 		loadSidebar: './sidebar.md',
-		// 改入口文件名
+		// Set the entry page file / Definir o arquivo da página inicial
 		homepage: './home.md',
-		// 不启用顶部导航栏，没啥用
+		// Disable the top navigation bar; not useful here / Desabilitar a barra de navegação superior; sem utilidade aqui
 		loadNavbar: false,
-		// 启用封面
+		// Enable cover page / Habilitar a capa
 		coverpage: true,
-		// 最大支持渲染的标题层级
+		// Maximum rendered heading level / Nível máximo de título renderizado
 		maxLevel: 5,
-		// 自定义侧边栏后默认不会再生成目录，设置生成目录的最大层级（文档建议配置为2-4）
+		// With a custom sidebar the default TOC is no longer generated; set maximum contents level (recommended 2–4) / Com barra lateral personalizada, o índice padrão não é mais gerado; definir nível máximo (recomendado 2–4)
 		subMaxLevel: 4,
-		// 移动小屏设备(手机等)下合并导航栏到侧边栏
+		// Merge navigation into the sidebar on small mobile displays / Mesclar a navegação na barra lateral em telas móveis pequenas
 		mergeNavbar: true,
-		// 封面文件
+		// Cover page file / Arquivo de capa
 		coverpage: './coverpage.md',
-		// 404页面
+		// 404 page / Página 404
 		notFoundPage: '404.md',
-		// 换页时自动回到顶层
+		// Automatically scroll to top on page changes / Voltar automaticamente ao topo ao mudar de página
 		auto2top: true,
-		// 更改主题色
+		// Change theme color / Alterar a cor do tema
 		themeColor: '#55CCAA',
 	}
   </script>
 
 
-  <!-- docsify所需的js依赖 -->
+  <!-- JavaScript dependency for Docsify / Dependência JavaScript do Docsify -->
   <script src="./dependence/docsify.min.js"></script>
-  <!-- emoji表情支持js -->
+  <!-- Emoji support JavaScript / JavaScript de suporte a emojis -->
   <script src="./dependence/emoji.min.js"></script>
-  <!-- 分页导航插件 -->
+  <!-- Pagination/navigation plugin / Plugin de paginação e navegação -->
   <script src="./dependence/docsify-pagination.min.js"></script>
-  <!-- 很酷的Tips框框 -->
+  <!-- Cool tips boxes / Caixas de dicas -->
   <script src="./dependence/docsify-plugin-flexible-alerts.min.js"></script>
-  <!-- 在所有的代码块上添加一个简单的Copy to clipboard按钮 -->
+  <!-- Add a simple Copy to clipboard button to all code blocks / Adicionar um botão simples de cópia a todos os blocos de código -->
   <script src="./dependence/docsify-copy-code.min.js"></script>
-  <!-- 搜索插件 -->
+  <!-- Search plugin / Plugin de pesquisa -->
   <script src="./dependence/search.min.js"></script>
 
 </body>

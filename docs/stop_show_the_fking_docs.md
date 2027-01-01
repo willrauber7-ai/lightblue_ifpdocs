@@ -1,8 +1,8 @@
 > [!NOTE|style:flat|label:Note]
-> 由衷感谢[KKoishi](https://github.com/Koishi-Satori)所编写的基于HTTP的netIO
+> Sincere thanks to [KKoishi](https://github.com/Koishi-Satori) for the HTTP-based netIO. / Muito obrigado a [KKoishi](https://github.com/Koishi-Satori) pelo netIO baseado em HTTP.
 >
-> 这帮助我在SafeIO还在去世的情况下可以实现持久化保存
+> This allowed persistent storage while SafeIO was still broken. / Isso permitiu implementar armazenamento persistente enquanto SafeIO ainda estava indisponível.
 
-简单来讲，聊天栏输入!sdf，就可以在此后进入服务器时不再黑屏
+Simply enter !sdf in chat and the black screen will no longer appear on subsequent server joins. / Basta digitar !sdf no chat e a tela preta não aparecerá mais nos próximos acessos ao servidor.
 
-但是我还是建议你常来看看文档，因为指不定会更新什么好玩的！
+However, I still recommend checking the documentation regularly; who knows what fun updates may come! / Contudo, ainda recomendo consultar a documentação com frequência; quem sabe que atualizações divertidas chegarão!

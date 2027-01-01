@@ -1,18 +1,28 @@
 <!--
-> [!NOTE|style:flat|label:Note]
+> [!NOTE|style:flat|label:Note / Nota]
 >
-> <strong><font color="#17a2b8">如果你发现了任何BUG（或者疑似）一定要积极的反馈给我！这真的很重要！</font></strong>
+> <strong><font color="#17a2b8">If you discover any BUG (or a suspected one), please actively report it to me! It really matters! / Se descobrir qualquer BUG (ou suspeita de um), por favor me avise! Isso é muito importante!</font></strong>
 >
-> 联系方式：
+> Contact / Contato:
 >
-> QQ群：`150381961` [@LightBlueCube](https://github.com/LightBlueCube)
+> QQ group / Grupo QQ: `150381961` [@LightBlueCube](https://github.com/LightBlueCube)
 >
-> 或[发送一个Issues](https://github.com/LightBlueCube/Infinite-Firepower/issues/new/choose)给我
-
+> Or [send me an issue](https://github.com/LightBlueCube/Infinite-Firepower/issues/new/choose) / Ou [envie-me uma issue](https://github.com/LightBlueCube/Infinite-Firepower/issues/new/choose).
+>
 -->
 <br/>
 
-> [!NOTE|style:callout|label:特别鸣谢（名字按首字母顺序排列）：]
+> [!NOTE|style:flat|label:Project credits / Créditos do projeto]
+> Original project and documentation: [LightBlueCube](https://github.com/LightBlueCube), [IFPdocs upstream](https://github.com/LightBlueCube/ifpdocs).
+>
+> Projeto e documentação originais: [LightBlueCube](https://github.com/LightBlueCube), [IFPdocs original](https://github.com/LightBlueCube/ifpdocs).
+>
+> This English and Brazilian Portuguese localization is a downstream contribution by [willrauber7-ai](https://github.com/willrauber7-ai), with the original authors and license preserved.
+>
+> Esta localização em inglês e português brasileiro é uma contribuição derivada de [willrauber7-ai](https://github.com/willrauber7-ai), com os autores e a licença originais preservados.
+
+
+> [!NOTE|style:callout|label:Special thanks (alphabetical order) / Agradecimentos especiais (ordem alfabética):]
 >
 > [cmggy](https://github.com/cmggy)
 >
@@ -32,12 +42,14 @@
 
 <br/>
 
-> [!WARNING|style:flat|label:已知问题]
-> <strong><font color="#852d12">使用某些更改技能HUD显示类MOD可能会导致部分客制化泰坦技能的充能无法正常显示</font></strong>
+> [!WARNING|style:flat|label:Known issues / Problemas conhecidos]
+> <strong><font color="#852d12">Some mods that change the ability HUD may prevent charge levels for certain custom Titan abilities from displaying correctly. / Alguns mods que alteram o HUD de habilidades podem impedir a exibição correta da carga de certas habilidades dos Titãs personalizados.</font></strong>
 >
-> 此问题主要是因为MOD更改过的HUD显示充能剩余的逻辑和原版不一致，导致部分客制化泰坦的技能因为客户端不同步的问题充能条会抽风，此问题无法修复（因为我没法知道你用什么mod,就算知道了我也没有权限改你的游戏）
+> This is mainly caused by modified HUD logic for remaining charge differing from the original game logic. Some custom Titan abilities then exhibit erratic charge bars due to client desynchronization. I cannot fix this, because I cannot know which mod you use, and even if I did, I cannot modify your game.
 >
-> 可能的受影响技能：游侠左栏位，天图右栏位
+> Isso ocorre principalmente porque a lógica modificada do HUD para a carga restante difere da lógica original do jogo. Algumas habilidades dos Titãs personalizados passam a apresentar barras de carga erráticas devido à dessincronização com o cliente. Não posso corrigir isso, pois não sei qual mod você usa e não tenho permissão para modificar seu jogo, mesmo se soubesse.
+>
+> Potentially affected abilities: Ranger's left slot and Atlas' right slot. / Habilidades possivelmente afetadas: espaço esquerdo do Patrulheiro e espaço direito de Atlas.
 
-> [!TIP|style:flat|label:Tips]
-> 如果你使用的是手机端，可以在左下角打开侧边栏
+> [!TIP|style:flat|label:Tips / Dicas]
+> On mobile devices, open the sidebar using the control in the bottom-left corner. / Em dispositivos móveis, abra a barra lateral pelo controle no canto inferior esquerdo.

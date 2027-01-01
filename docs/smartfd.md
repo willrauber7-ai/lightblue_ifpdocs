@@ -1,24 +1,35 @@
-> [!TIP|style:flat|label:Tips]
-> 聪明边境是一个因为我看不下去原版边境防御增加难度竟然只是把伤害翻了2.5倍所以才开了个尝试不更改伤害倍数而通过其他方式增加难度的服务器
+> [!TIP|style:flat|label:Tips / Dicas]
+> Smarter Frontier Defense is a server I created because I disliked that increasing difficulty in vanilla Frontier Defense merely multiplied damage by 2.5. It attempts to increase difficulty through other means without changing the damage multiplier.
 >
-> 使用了[Zanieon](https://github.com/Zanieon)的[gamemode_fd_experimental](https://github.com/Zanieon/NorthstarMods/tree/gamemode_fd_experimental)作为fd模式的实现，非常感谢
+> Defesa da Fronteira mais inteligente é um servidor que criei porque não gostava de como o aumento da dificuldade na Defesa da Fronteira original apenas multiplicava o dano por 2,5. Ele tenta elevar a dificuldade por outros meios, sem alterar o multiplicador de dano.
+>
+> It uses [Zanieon](https://github.com/Zanieon)'s [gamemode_fd_experimental](https://github.com/Zanieon/NorthstarMods/tree/gamemode_fd_experimental) as the FD implementation. Many thanks! / Utiliza o [gamemode_fd_experimental](https://github.com/Zanieon/NorthstarMods/tree/gamemode_fd_experimental) de [Zanieon](https://github.com/Zanieon) como a implementação do FD. Muito obrigado!
 
-## 常规
+## General / Geral
 
-启用了神盾升级，客制化泰坦的神盾升级详见[这里](docs/fdupgrade.md)
+Aegis upgrades enabled; see [here](docs/fdupgrade.md) for custom Titan Aegis upgrades.
+<br/>Melhorias Aegis ativadas; consulte [aqui](docs/fdupgrade.md) as melhorias Aegis dos Titãs personalizados.
 
-使用空投舱重生，重生点会选择附近队友最多的一个
+Respawn via drop pod; the spawn point with the most nearby teammates is selected.
+<br/>Renascimento por cápsula de desembarque; escolhe-se o ponto de renascimento com mais aliados próximos.
 
-回合结束后获得的基础金额提升到1145元
+Base cash received after each wave increased to 1145.
+<br/>Dinheiro-base recebido ao final de cada onda aumentado para 1145.
 
-泰坦获取速度改为1.0倍（原版0.7倍，在高难度下更低）
+Titan acquisition rate changed to 1.0× (vanilla 0.7×, even lower on high difficulty).
+<br/>Taxa de obtenção de Titã alterada para 1,0× (original 0,7×, ainda menor em dificuldade alta).
 
-击杀非泰坦单位也会算四分之一的连杀值到连杀奖励，所有连杀的获取条件都小幅度提高
+Non-Titan kills contribute one quarter of a kill to killstreak rewards; requirements for all streak rewards are slightly increased.
+<br/>Eliminações de unidades que não sejam Titãs contribuem com um quarto de eliminação para as recompensas de sequência; os requisitos de todas as recompensas foram ligeiramente aumentados.
 
-虽然显示为简单难度但实际上难度系数是大师
+Although displayed as Easy difficulty, the actual difficulty factor is Master.
+<br/>Embora exibido como dificuldade Fácil, o fator de dificuldade real é Mestre.
 
-采集机护盾血量提升至8000
+Harvester shield health increased to 8000.
+<br/>Vida do escudo da Colheitadeira aumentada para 8000.
 
-取消了AI对玩家的伤害加倍
+Removed the AI damage multiplier against players.
+<br/>Removido o multiplicador de dano da IA contra jogadores.
 
-回合失败可以重试最多十次
+Failed waves can be retried up to ten times.
+<br/>Ondas fracassadas podem ser repetidas até dez vezes.

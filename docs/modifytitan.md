@@ -1,197 +1,273 @@
-> [!NOTE|style:flat|label:Note]
-> 一些名词解释：装甲单位指泰坦，死神，撤离艇这类大型实体，非装甲单位则指铁驭，步枪兵，幽灵战士，潜行者这一类的小型单位
+> [!NOTE|style:flat|label:Note / Nota]
+> Terminology: armored units are large entities such as Titans, Reapers and evacuation ships. Unarmored units are smaller entities such as Pilots, rifle Grunts, Spectres and Stalkers.
+>
+> Terminologia: unidades blindadas são entidades grandes como Titãs, Reapers e naves de evacuação. Unidades não blindadas são entidades menores, como Pilotos, soldados de infantaria, Spectres e Stalkers.
 
-## 客制化泰坦
+## Custom Titans / Titãs personalizados
 
-> [!ATTENTION|style:flat|label:Attention]
-> 所有客制化泰坦<strong><font color="#dc3545">均不支持任何自定配件</font></strong>，但支持自定被动
+> [!ATTENTION|style:flat|label:Attention / Atenção]
+> All custom Titans <strong><font color="#dc3545">do not support any custom kits</font></strong>, but do support custom passives.
+>
+> Nenhum Titã personalizado <strong><font color="#dc3545">suporta kits personalizados</font></strong>, mas todos suportam passivas personalizadas.
 
-> [!NOTE|style:flat|label:Note]
-> 部分泰坦技能和功能使用和参考了[VoyageDB](https://github.com/DBmaoha)的[Super.Mixed.Game](https://github.com/DBmaoha/Super.Mixed.Game)，在此由衷感谢！
+> [!NOTE|style:flat|label:Note / Nota]
+> Some Titan abilities and features use or reference [VoyageDB](https://github.com/DBmaoha)'s [Super.Mixed.Game](https://github.com/DBmaoha/Super.Mixed.Game). Sincere thanks!
+>
+> Algumas habilidades e funcionalidades de Titãs utilizam ou referenciam o [Super.Mixed.Game](https://github.com/DBmaoha/Super.Mixed.Game) de [VoyageDB](https://github.com/DBmaoha). Muito obrigado!
 
-### 执政官
+### Archon / Arconte
 
-启用：离子，携带至尊涂装
+Enabled by: Ion / Íon, with Prime skin. / Habilitado por: Ion / Íon, com pintura Prime.
 
-血量：10000（4格）
+Health: 10000 (4 bars) / Vida: 10000 (4 barras)
 
-左栏位：被动式涡旋防护罩
+Left slot: Passive Vortex Shield / Espaço esquerdo: Escudo de Vórtice passivo
 
-> 防护罩接到子弹后会立刻反弹，在未收到攻击时会缓慢恢复（包括开启时），但每收到一次攻击都会降低剩余时间以及一个较长的恢复冷却
+> Deflects projectiles immediately. Slowly regenerates while not taking damage, even when active. Every hit reduces remaining duration and imposes a long regeneration cooldown.
+>
+> Rebate projéteis imediatamente. Regenera-se lentamente quando não recebe dano, mesmo estando ativo. Cada golpe reduz a duração restante e impõe um longo tempo de recarga.
 
-中栏位：电磁陷阱
+Middle slot: Electromagnetic Trap / Espaço central: Armadilha Eletromagnética
 
-> 快速布置一排电弧场，瘫痪贸然穿越的敌方泰坦的视觉系统
+> Rapidly deploys a row of Arc Fields, disabling vision systems of enemy Titans crossing them.
+>
+> Posiciona rapidamente uma fileira de Campos de Arco, incapacitando a visão dos Titãs inimigos que os atravessam.
 
-右栏位：电浆爆破弹
+Right slot: Plasma Blast Grenade / Espaço direito: Granada de Explosão de Plasma
 
-> 投掷一个电弧榴弹，落地后延迟爆炸
+> Throws an Arc Grenade that explodes shortly after landing.
+>
+> Arremessa uma Granada de Arco que explode pouco depois de tocar o solo.
 
-主武器：电弧机炮
+Primary weapon: Arc Cannon / Arma principal: Canhão de Arco
 
-> 一个需要充能才可以释放的武器，粘连攻击落点附近敌人
+> A weapon that must charge before firing, with chaining damage around the impact point.
+>
+> Arma que deve ser carregada antes do disparo, com dano em cadeia ao redor do ponto de impacto.
 
-核心： 磁暴核心
+Core: Magnetic Storm Core / Núcleo: Núcleo de Tempestade Magnética
 
-> 启用后发射三道电涌
+> Releases three electric surges upon activation.
+>
+> Lança três ondas elétricas ao ativar.
 
-### 野牛
+### Bison / Bisão
 
-启用：烈焰，携带至尊涂装
+Enabled by: Scorch / Chamusco, with Prime skin. / Habilitado por: Scorch / Chamusco, com pintura Prime.
 
-血量：12500（5格）
+Health: 12500 (5 bars) / Vida: 12500 (5 barras)
 
-左栏位：跟随护盾
+Left slot: Following Shield / Espaço esquerdo: Escudo Seguidor
 
-> 一个会跟随使用者的粒子盾
+> A particle shield that follows the user.
+>
+> Um escudo de partículas que acompanha o usuário.
 
-中栏位：野牛突刺
+Middle slot: Bison Charge / Espaço central: Investida do Bisão
 
-> 在地面使用时冲刺速度更快，在空中使用时跳跃高度更高
+> Dashes faster on the ground and jumps higher when used in the air.
+>
+> Avança mais rápido no chão e salta mais alto ao ser usado no ar.
 
-右栏位：牵引力场
+Right slot: Traction Field / Espaço direito: Campo de Tração
 
-> 在一段较短锁定后发射，会将目标拉向野牛，目标可以通过反向冲刺来抵消
+> Fires after a brief lock-on and pulls the target toward Bison. The target can counteract it by dashing in the opposite direction.
+>
+> Dispara após breve travamento e atrai o alvo em direção ao Bisão. O alvo pode neutralizá-lo com uma investida na direção oposta.
 
-主武器：野牛拳
+Primary weapon: Bison Punch / Arma principal: Soco do Bisão
 
-> 比一般泰坦出拳要慢的多，但其伤害被大幅强化
+> Punches much slower than a normal Titan but damage is greatly increased.
+>
+> Soca muito mais lentamente do que um Titã normal, mas causa muito mais dano.
 
-核心：撼地核心
+Core: Earthshaker Core / Núcleo: Núcleo Sísmico
 
-> 启用后在一次大冲刺后拍地，对周围泰坦造成毁灭性打击
+> Upon activation, performs a big charge then slams the ground, heavily damaging surrounding Titans.
+>
+> Ao ativar, executa uma grande investida e golpeia o chão, causando dano devastador aos Titãs ao redor.
 
-> [!WARNING|style:flat|label:Attention]
-> 野牛不会被卡拳，同样的，野牛也无法卡别人拳
+> [!WARNING|style:flat|label:Attention / Atenção]
+> Bison cannot have its punch blocked by timing another punch, nor can it block another Titan's punch in this manner.
+>
+> O Bisão não pode ter seu soco travado por um soco simultâneo, nem pode travar o soco de outro Titã dessa maneira.
 
-### 野兽四号
+### Brute 4
 
-启用：北极星，携带至尊涂装
+Enabled by: Northstar, with Prime skin. / Habilitado por: Northstar, com pintura Prime.
 
-血量：7500（3格）
+Health: 7500 (3 bars) / Vida: 7500 (3 barras)
 
-左栏位：牵引护盾
+Left slot: Traction Shield / Espaço esquerdo: Escudo de Tração
 
-> 发射一个粒子盾，推开撞到的所有敌人
+> Fires a particle shield that pushes away all enemies it hits.
+>
+> Lança um escudo de partículas que afasta todos os inimigos atingidos.
 
-中栏位：偏移回溯
+Middle slot: Phase Recall / Espaço central: Retorno de Fase
 
-> 按下一次技能记录当前位置，再按下一次技能会在一个蓄力延迟后相位传送回之前记录的位置<br/>
-> 技能剩余的充能表示记录位置的剩余保质期，过保质期但是未使用，技能会从一半充能开始恢复<br/>
-> 相位不会安|德森
+> Press once to record the current position; press again to phase back to that position after a charge-up delay.<br/>Remaining charge indicates how long the saved position is valid. If it expires unused, the ability starts recharging from half charge.<br/>Phasing does not Anderson you (original author's joke).
+>
+> Pressione uma vez para registrar a posição atual; pressione novamente para retornar em fase a ela após uma demora de carregamento.<br/>A carga restante indica por quanto tempo a posição registrada é válida. Se expirar sem uso, a habilidade começa a recarregar a partir de metade da carga.<br/>A fase não fará de você um Anderson (piada do autor original).
 
-右栏位：重力节点
+Right slot: Gravity Node / Espaço direito: Nódulo Gravitacional
 
-> 发射一个节点，会将周围的敌人吸入
+> Launches a node that pulls in nearby enemies.
+>
+> Lança um nódulo que atrai inimigos próximos.
 
-主武器：四段火箭
+Primary weapon: Quad Rocket / Arma principal: Foguete Quádruplo
 
-> 发射四枚火箭，或是切换单发射击
+> Fires four rockets or switches to single-shot mode.
+>
+> Dispara quatro foguetes ou alterna para o modo de tiro único.
 
-核心：重力核心
+Core: Gravity Core / Núcleo: Núcleo Gravitacional
 
-> 启用后会将周围敌人吸入
+> Pulls in surrounding enemies when activated.
+>
+> Atrai inimigos ao redor ao ativar.
 
-### 游侠
+### Ranger / Patrulheiro
 
-启用：浪人，携带至尊涂装
+Enabled by: Ronin, with Prime skin. / Habilitado por: Ronin, com pintura Prime.
 
-血量：7500（3格）
+Health: 7500 (3 bars) / Vida: 7500 (3 barras)
 
-左栏位：疾速剑封
+Left slot: Rapid Sword Block / Espaço esquerdo: Bloqueio de Espada Rápido
 
-> 减伤50%，在充能耗尽之前会加快游侠的移动速度
+> Reduces damage by 50% and increases Ranger's movement speed until charge is depleted.
+>
+> Reduz o dano em 50% e aumenta a velocidade de movimento do Patrulheiro até a carga acabar.
 
-中栏位：电弧场
+Middle slot: Arc Field / Espaço central: Campo de Arco
 
-> 在泰坦周围形成一圈对非装甲单位特化的电弧场
+> Forms a ring around the Titan specialized against unarmored units.
+>
+> Forma um anel ao redor do Titã, especializado contra unidades não blindadas.
 
-右栏位：同步弹头
+Right slot: Synchronized Warheads / Espaço direito: Ogivas Sincronizadas
 
-> 在锁定目标后发射，命中会对目标造成短暂的瘫痪
+> Fires after locking onto a target; hits briefly disable it.
+>
+> Dispara após travar um alvo; ao acertá-lo, incapacita-o brevemente.
 
-主武器：三连环榴弹
+Primary weapon: Triple Grenade Launcher / Arma principal: Lança-granadas triplo
 
-> 发射三枚榴弹，命中装甲会立刻爆炸
+> Fires three grenades that explode immediately on armored targets.
+>
+> Dispara três granadas que explodem imediatamente ao atingir blindados.
 
-核心：冲刺核心
+Core: Dash Core / Núcleo: Núcleo de Investida
 
-> 启用后无限冲刺
+> Infinite dashes upon activation.
+>
+> Investidas ilimitadas ao ativar.
 
-### 天图
+### Atlas
 
-启用：强力，携带至尊涂装
+Enabled by: Tone, with Prime skin. / Habilitado por: Tone, com pintura Prime.
 
-血量：10000（4格）
+Health: 10000 (4 bars) / Vida: 10000 (4 barras)
 
-左栏位：彩虹护罩
+Left slot: Rainbow Shield / Espaço esquerdo: Escudo Arco-Íris
 
-> 在原地生成一个无敌的RGB泡泡护盾
+> Creates an invulnerable RGB bubble shield at the current position.
+>
+> Cria um escudo de bolha RGB invulnerável na posição atual.
 
-中栏位：线圈重载
+Middle slot: Coil Overload / Espaço central: Sobrecarga de Bobina
 
-> 超载主武器的线圈加速模块，在使用后的6发子弹内无下坠，并且速度更快，使用期间的剩余充能表示还可以发射多少次
+> Overloads the primary weapon's coil acceleration module. The next six shots have no bullet drop and higher velocity. Remaining charge indicates shots left.
+>
+> Sobrecarrega o módulo de aceleração por bobina da arma principal. Os seis disparos seguintes não têm queda de projétil e têm velocidade maior. A carga restante indica quantos disparos ainda podem ser efetuados.
 
-右栏位：标记射线
+Right slot: Marking Beam / Espaço direito: Feixe de Marcação
 
-> 击中敌人后会短时间标记敌人，被标记目标受到的伤害会加倍
+> Briefly marks enemies on hit. Marked targets receive double damage.
+>
+> Marca inimigos brevemente ao atingir. Alvos marcados recebem dano dobrado.
 
-主武器：40cm机炮
+Primary weapon: 40 cm cannon / Arma principal: canhão de 40 cm
 
-> 超大的口径虽能造成极高的伤害，但也有着严重的下坠和过低的初速
+> Very large caliber inflicts extremely high damage, at the cost of severe drop and low initial velocity.
+>
+> O calibre extremamente grande causa dano altíssimo, ao custo de grande queda e baixa velocidade inicial.
 
-核心：破坏核心
+Core: Destruction Core / Núcleo: Núcleo de Destruição
 
-> 启用后大幅提升天图所能造成的伤害
+> Greatly increases Atlas' damage output when activated.
+>
+> Aumenta bastante o dano de Atlas ao ativar.
 
-### 巨妖
+### Kraken
 
-启用：军团，携带至尊涂装
+Enabled by: Legion / Legião, with Prime skin. / Habilitado por: Legion / Legião, com pintura Prime.
 
-血量：12500（5格）
+Health: 12500 (5 bars) / Vida: 12500 (5 barras)
 
-左栏位：穹顶护盾
+Left slot: Dome Shield / Espaço esquerdo: Escudo de Domo
 
-> 激活一个穹顶护盾跟随并全方位保护使用者，当护盾遭遇使用者冲刺或受到近战攻击时护盾会立刻消失，无论剩余多少血量
+> Activates a dome shield that follows and protects in all directions. It disappears immediately if the user dashes or a melee attack hits the shield, irrespective of remaining health.
+>
+> Ativa um escudo de domo que acompanha o usuário e protege em todas as direções. Desaparece imediatamente se o usuário investir ou se um ataque corpo a corpo atingir o escudo, independentemente da vida restante.
 
-中栏位：投掷型强化电子烟幕
+Middle slot: Throwable Enhanced Electric Smoke / Espaço central: Fumaça Elétrica Reforçada Arremessável
 
-> 扔出一枚对装甲单位特化的电子烟幕
+> Throws Electric Smoke specialized against armored units.
+>
+> Arremessa Fumaça Elétrica especializada contra unidades blindadas.
 
-右栏位：球状闪电
+Right slot: Ball Lightning / Espaço direito: Relâmpago Globular
 
-> 发射一个电球，伤害装甲单位时会恢复巨妖的护盾
+> Fires an electric sphere; damage to armored units restores Kraken's shields.
+>
+> Lança uma esfera elétrica; causar dano a unidades blindadas restaura os escudos do Kraken.
 
-主武器：龙息霰弹枪
+Primary weapon: Dragon's Breath Shotgun / Arma principal: Escopeta Sopro de Dragão
 
-> 发射的子弹会碎裂成多个铝热剂碎片
+> Projectiles fragment into multiple thermite pieces.
+>
+> Seus projéteis fragmentam-se em vários pedaços de termite.
 
-核心：护盾核心
+Core: Shield Core / Núcleo: Núcleo de Escudo
 
-> 启用后超载护盾发生器
+> Overloads the shield generator when activated.
+>
+> Sobrecarrega o gerador de escudo ao ativar.
 
-### 远征
+### Expedition / Expedição
 
-启用：帝王，携带"帝王边境"皮肤
+Enabled by: Monarch, with the "Monarch Frontier" skin. / Habilitado por: Monarca, com a pintura "Monarch Frontier".
 
-血量：12500（5格）
+Health: 12500 (5 bars) / Vida: 12500 (5 barras)
 
-左栏位：涡旋防护罩
+Left slot: Vortex Shield / Espaço esquerdo: Escudo de Vórtice
 
-> 接住子弹并反弹！
+> Catch projectiles and reflect them!
+>
+> Intercepte projéteis e reflita-os!
 
-中栏位：电子烟幕
+Middle slot: Electric Smoke / Espaço central: Fumaça Elétrica
 
-> 电击！反训牛或是阻挡敌方泰坦前进路线！
+> Shock! Counter rodeos or block enemy Titans' paths!
+>
+> Choque! Contra rodeios ou para bloquear o caminho de Titãs inimigos!
 
-右栏位：多目标飞弹
+Right slot: Multi-Target Missile / Espaço direito: Míssil Multialvo
 
-> 锁定多个目标并发射多枚导弹！
+> Lock multiple targets and launch multiple missiles!
+>
+> Trave vários alvos e lance múltiplos mísseis!
 
-主武器：XO16
+Primary weapon: XO16 / Arma principal: XO16
 
-> 经典款！可靠又有效！
+> Classic model! Reliable and effective!
+>
+> Modelo clássico! Confiável e eficaz!
 
-核心：爆发核心
+Core: Burst Core / Núcleo: Núcleo de Rajada
 
-> 爆发！短时间超载主武器！
+> Burst! Temporarily overload the primary weapon!
+>
+> Rajada! Sobrecarregue temporariamente a arma principal!

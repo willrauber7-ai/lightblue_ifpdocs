@@ -1,40 +1,54 @@
-> [!NOTE|style:flat|label:Note]
-> 如果意外掉线，在对局结束之前重连会尝试恢复离线前的连杀数据和拥有的连杀奖励
+> [!NOTE|style:flat|label:Note / Nota]
+> If you are unexpectedly disconnected, reconnecting before the match ends will attempt to restore previous killstreak data and owned rewards.
+>
+> Se cair inesperadamente, reconectar antes do fim da partida tentará restaurar os dados das sequências de eliminações e as recompensas adquiridas.
 
-## 连杀奖励
+## Killstreak rewards / Recompensas por sequência de eliminações
 
-> [!NOTE|style:flat|label:Note]
-> 不同的玩法可能会更改连杀奖励的获取条件，详见玩法说明
+> [!NOTE|style:flat|label:Note / Nota]
+> Game modes may change the requirements for obtaining killstreak rewards; see their descriptions.
+>
+> Diferentes modos podem alterar os requisitos das recompensas de sequência; consulte as descrições dos modos.
 
-每当玩家击杀5人（包括NPC泰坦）时**都会获得**一个核武泰坦
+Every 5 kills (including NPC Titans) **always award** one Nuclear Titan.
+<br/>A cada 5 eliminações (incluindo Titãs NPC), **sempre se recebe** um Titã Nuclear.
 
-每当玩家击杀12人（包括NPC泰坦）时**都会获得**一个巡弋飞弹
+Every 12 kills (including NPC Titans) **always award** one cruise missile.
+<br/>A cada 12 eliminações (incluindo Titãs NPC), **sempre se recebe** um míssil de cruzeiro.
 
-当玩家连杀4人（包括NPC泰坦）时**会获得**一个轨道轰炸
+A streak of 4 kills (including NPC Titans) **awards** one orbital bombardment.
+<br/>Uma sequência de 4 eliminações (incluindo Titãs NPC) **concede** um bombardeio orbital.
 
-当玩家连杀6人（包括NPC泰坦）时**会获得**一个[SCP-018](https://scp-wiki-cn.wikidot.com/scp-018)
+A streak of 6 kills (including NPC Titans) **awards** one [SCP-018](https://scp-wiki-cn.wikidot.com/scp-018).
+<br/>Uma sequência de 6 eliminações (incluindo Titãs NPC) **concede** um [SCP-018](https://scp-wiki-cn.wikidot.com/scp-018).
 
-**当且仅当玩家一命击杀**其他20名玩家时会获得折叠时空武器打击能力
+**If and only if the player kills** 20 other players in one life, they obtain a Fold Weapon strike.
+<br/>**Se e somente se o jogador eliminar** outros 20 jogadores em uma única vida, receberá a capacidade de executar um ataque com a Arma de Dobra.
 
-## 连杀GUI菜单
+## Killstreak GUI menu / Menu GUI de sequências
 
-在铁驭状态下按`泰坦辅助技能键（默认为G）`可以打开`GUI菜单`
+While playing as a Pilot, press the `Titan Utility key (default G)` to open the `GUI menu`.
+<br/>Enquanto estiver como Piloto, pressione a `tecla de habilidade utilitária do Titã (G por padrão)` para abrir o `menu GUI`.
 
-> [!NOTE|style:flat|label:Note]
-> 如果找不到该按键可以去看 **设定 - 控制 - 按键对应** 内的`泰坦辅助技能`绑定的是什么
+> [!NOTE|style:flat|label:Note / Nota]
+> If you cannot find the key, check **Settings - Controls - Key Bindings**, under `Titan Utility`.
+>
+> Se não encontrar a tecla, consulte **Configurações - Controles - Ajuste de teclas**, em `Habilidade utilitária do Titã`.
 
-可在`GUI菜单`内查看连杀获取进度，铁驭和铁驭护盾的剩余血量，使用连杀奖励，丢出/使用电池
+The `GUI menu` shows killstreak progress, remaining Pilot and Pilot shield health, and allows the use of killstreak rewards and dropping/using batteries.
+<br/>O `menu GUI` exibe o progresso das sequências, vida restante do Piloto e do escudo, e permite usar recompensas, descartar ou usar baterias.
 
-## 不定时连杀奖励空投
+## Occasional killstreak reward airdrops / Entregas aéreas ocasionais de recompensas
 
-游戏中会不定时投放一个空投
+An airdrop is delivered periodically during a game. / Uma entrega aérea ocorre de tempos em tempos durante a partida.
 
-领取空投可以获得一定量的随机连杀奖励
+Claiming it awards a number of random killstreak rewards. / Reivindicá-la concede algumas recompensas de sequência aleatórias.
 
 <br/>
 
 ----
 
-为了给你们一点神必的感觉所以我不打算写关于连杀奖励的效果介绍
+To preserve a little mystery, I will not describe the effects of the killstreak rewards.
+<br/>Para manter um pouco de mistério, não pretendo descrever os efeitos das recompensas de sequência.
 
-> <s>绝对不是因为我懒</s>
+> <s>Definitely not because I am lazy. / Definitivamente não é porque sou preguiçoso.</s>

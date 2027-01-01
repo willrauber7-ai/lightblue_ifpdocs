@@ -1,41 +1,41 @@
-- [<font color="#0099CC">首页 / Main Page</font>](/)
+- [<font color="#0099CC">Main Page / Página inicial</font>](/)
 
-- <strong><font color="#00BB33">Introduction</font></strong>
+- <strong><font color="#00BB33">Introduction / Introdução</font></strong>
 
-  - [<font color="#FF1199">更新日志 / CHANGELOG</font>](changelog.md)
+  - [<font color="#FF1199">CHANGELOG / Registro de alterações</font>](changelog.md)
 
-  - [<font color="#33CCAA">连杀奖励和GUI菜单</font>](docs/killstreak.md)
+  - [<font color="#33CCAA">Killstreak rewards and GUI menu / Recompensas por sequência de eliminações e menu GUI</font>](docs/killstreak.md)
 
-  - [<font color="#33CCAA">铁驭个人护盾</font>](docs/pilotshield.md)
+  - [<font color="#33CCAA">Pilot personal shield / Escudo pessoal do Piloto</font>](docs/pilotshield.md)
 
-  - [<font color="#33CCAA">一代训牛术和电池机制</font>](docs/rodeo.md)
+  - [<font color="#33CCAA">First-game rodeo and battery system / Rodeio do primeiro jogo e sistema de baterias</font>](docs/rodeo.md)
 
-  - [<font color="#33CCAA">原版泰坦的改动</font>](docs/vanillatitan.md)
+  - [<font color="#33CCAA">Vanilla Titan changes / Mudanças nos Titãs originais</font>](docs/vanillatitan.md)
 
-  - [<font color="#33CCAA">七个客制化铁驭技能</font>](docs/modifyskill.md)
+  - [<font color="#33CCAA">Seven custom Pilot abilities / Sete habilidades personalizadas dos Pilotos</font>](docs/modifyskill.md)
 
-  - [<font color="#33CCAA">七个客制化泰坦</font>](docs/modifytitan.md)
+  - [<font color="#33CCAA">Seven custom Titans / Sete Titãs personalizados</font>](docs/modifytitan.md)
 
-  - [<span class="gradient-text">自定义你发送的聊天文字的颜色</span>](docs/colorchat.md)
+  - [<span class="gradient-text">Customize chat text colors / Personalize as cores do texto do chat</span>](docs/colorchat.md)
 
-  - [<font color="#F4A261">客制化泰坦的神盾升级</font>](docs/fdupgrade.md)
+  - [<font color="#F4A261">Custom Titan Aegis upgrades / Melhorias Aegis dos Titãs personalizados</font>](docs/fdupgrade.md)
 
-- <strong><font color="#3344DD">Servers</font></strong>
+- <strong><font color="#3344DD">Servers / Servidores</font></strong>
 
-  - [<font color="#7755BB">[PVP]轮换模式服务器 "Rotation" 的介绍</font>](docs/rotation.md)
+  - [<font color="#7755BB">[PVP] Rotation server introduction / Introdução ao servidor Rotation</font>](docs/rotation.md)
 
-  - [<font color="#7755BB">[PVE]更聪明的边境防御的介绍</font>](docs/smartfd.md)
+  - [<font color="#7755BB">[PVE] Smarter Frontier Defense / Defesa da Fronteira mais inteligente</font>](docs/smartfd.md)
 
 <!--
-- <strong><font color="#DD8866">Developer</font></strong>
+- <strong><font color="#DD8866">Developer / Desenvolvedor</font></strong>
 
-  - [<font color="#FF9966">Music API(未完成)</font>](dev/musicapi.md)
+  - [<font color="#FF9966">Music API (unfinished / não concluída)</font>](dev/musicapi.md)
 
-  - [<font color="#33CCAA">关于关闭进游戏时的黑屏</font>](docs/stop_show_the_fking_docs.md)
-  - [<font color="#AA88FF">Stable中各个模式的改动</font>](docs/mode_for_stable.md)
-  - [<font color="#7755BB">无限火力Stable</font>](docs/stable.md)
-  - [<font color="#7755BB">无限火力Rotation</font>](docs/rotation.md)
-  - [<font color="#AA88FF">Rotation中各个模式的改动</font>](docs/mode_for_rotation.md)
-  - [<font color="#7755BB">Stable | 这个服务器是怎么爽怎么改的 | 只保证没超模怪</font>](docs/stable.md)
-  - [<font color="#7755BB">Rotation | 这个服务器是带轮换模式的 | 只会在合理范围内改动</font>](docs/rotation.md)
+  - [<font color="#33CCAA">Disabling the black screen when entering the game / Desativar a tela preta ao entrar no jogo</font>](docs/stop_show_the_fking_docs.md)
+  - [<font color="#AA88FF">Mode changes in Stable / Mudanças de modos em Stable</font>](docs/mode_for_stable.md)
+  - [<font color="#7755BB">Infinite Firepower Stable / Poder de Fogo Infinito Stable</font>](docs/stable.md)
+  - [<font color="#7755BB">Infinite Firepower Rotation / Poder de Fogo Infinito Rotation</font>](docs/rotation.md)
+  - [<font color="#AA88FF">Mode changes in Rotation / Mudanças de modos em Rotation</font>](docs/mode_for_rotation.md)
+  - [<font color="#7755BB">Stable | Modified for maximum fun | No overpowered builds guaranteed / Modificado para máxima diversão | Garantia contra configurações desbalanceadas</font>](docs/stable.md)
+  - [<font color="#7755BB">Rotation | Server with rotating modes | Only reasonable changes / Servidor com modos rotativos | Apenas alterações razoáveis</font>](docs/rotation.md)
 -->

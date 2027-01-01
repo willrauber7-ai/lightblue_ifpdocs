@@ -1,8 +1,7 @@
 <!-- _coverpage.md -->
 
-> 向下滑动以继续
+> Scroll down to continue / Deslize para baixo para continuar
 
 
-<!-- 背景图片 -->
-
+<!-- Background image / Imagem de fundo -->
 ![](./coverpage/)
